@@ -7,5 +7,6 @@ public class MissingInArray {
         long sum = Arrays.stream(arr).sum();
         long sumsum = (range*(range+1))/2;
         return (int) (sumsum-sum);
+
     }
 }
