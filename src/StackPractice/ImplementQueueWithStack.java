@@ -8,15 +8,17 @@ public class ImplementQueueWithStack {
 
     int dequeue() {
         // code here
-        int amount = s1.size() - 1;
+        if (s1.isEmpty()) {
+            return -1;
+        }
 
-        for (int i = 0; i < amount; i++) {
+        while (s1.size() > 1) {
             s2.add(s1.pop());
         }
 
         int num = s1.pop();
 
-        while(!s2.isEmpty()) {
+        while (!s2.isEmpty()) {
             s1.add(s2.pop());
         }
 
@@ -24,12 +26,11 @@ public class ImplementQueueWithStack {
     }
 
     void enqueue(int x) {
-        for (int i = 0; i < s1.size(); i++) {
+        while (!s1.isEmpty()) {
             s2.add(s1.pop());
         }
-        // code here
         s1.add(x);
-        for (int i = 0; i < s2.size(); i++) {
+        while (!s2.isEmpty()) {
             s1.add(s2.pop());
         }
     }
