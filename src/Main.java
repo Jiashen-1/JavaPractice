@@ -1,24 +1,31 @@
+import java.util.*;
 import java.io.*;
-import java.util.StringTokenizer;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        int n = Integer.parseInt(reader.readLine());
-        int count = 0;
-        for (int i = 0; i < n; i++) {
-            StringTokenizer a = new StringTokenizer(reader.readLine());
-            int b = Integer.parseInt(a.nextToken());
-            int c = Integer.parseInt(a.nextToken());
-            int d = Integer.parseInt(a.nextToken());
+        BufferedReader reader = new BufferedReader(new FileReader("word.in"));
+        StringTokenizer nk = new StringTokenizer(reader.readLine());
+        String[] essayWords = reader.readLine().split(" ");
+        reader.close();
+        FileWriter ewf = new FileWriter("word.out")
 
-            if (b+c+d >= 2) {
-                count++;
+        int n = Integer.parseInt(nk.nextToken());
+        int k = Integer.parseInt(nk.nextToken());
+        ArrayList<String> curr = new ArrayList<>();
+
+        for (String word : essayWords) {
+            int count = curr.stream().mapToInt(String::length).sum();
+            if (count + word.length() > k) {
+                ewf.write(String.join(" ", curr));
+                curr.clear();
+                curr.add(word);
+            } else {
+                curr.add(word);
             }
         }
 
-        System.out.println(count);
-
-        reader.close();
+        if (!curr.isEmpty()) {
+            System.out.println(String.join(" ", curr));
+        }
     }
 }
