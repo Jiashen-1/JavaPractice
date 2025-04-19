@@ -1,4 +1,4 @@
-package USACOGuide.GettingStarted;
+package USACOGuide.Bronze.Simulation;
 
 import java.util.*;
 import java.io.*;
