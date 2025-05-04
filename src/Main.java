@@ -1,6 +1,3 @@
-package USACOGuide.Bronze.Simulation;
-
-
 import java.util.*;
 import java.io.*;
 import java.lang.*;
