@@ -1,5 +1,9 @@
+package USACOGuide.Bronze.Simulation;
+
+
 import java.util.*;
 import java.io.*;
+import java.lang.*;
 
 public class Main {
     public static void main(String[] args) throws IOException {
@@ -8,7 +12,6 @@ public class Main {
         data.put("Bessie", 7);
         data.put("Elsie", 7);
         data.put("Mildred", 7);
-        data.put("bob", 7);
         int n = Integer.parseInt(reader.readLine());
         ArrayList<String[]> d = new ArrayList<>();
 
@@ -26,34 +29,37 @@ public class Main {
         };
 
         d.sort(a);
-        int max = Integer.parseInt(d.get(d.size()-1)[0]);
-        ArrayList<String> curr = new ArrayList<>();
+        ArrayList<String> curr = refresh(data);
         int count = 0;
 
         for(String[] i : d) {
             int num = data.get(i[1]) + Integer.parseInt(i[2]);
             System.out.println(num + "|" + i[1]);
             data.replace(i[1], num);
-            int numCurr = 7;
+            ArrayList<String> newCurr = refresh(data);
 
-            if (!curr.isEmpty()) {
-               numCurr = data.get(curr.get(0));
+            if(!curr.equals(newCurr)) {
+                count++;
             }
-            if (num > numCurr) {
-                count += 1;
-                curr.clear();
-                curr.add(i[1]);
-            } else if (num == numCurr && Integer.parseInt(i[2]) != 0) {
-                count += 1;
-                curr.add(i[1]);
-            } else if (num < numCurr && curr.contains(i[1])) {
-                count += 1;
-                curr.remove(i[1]);
-            }
+
+            curr = newCurr;
         }
 
         PrintWriter writer = new PrintWriter("measurement.out");
         writer.println(count);
         writer.close();
+    }
+
+    private static ArrayList<String> refresh(HashMap<String, Integer> data) {
+        ArrayList<String> curr = new ArrayList<>();
+        int best = data.values().stream().mapToInt(i -> i).max().orElse(-1);
+
+        data.forEach((name, val) -> {
+            if (val == best) {
+                curr.add(name);
+            }
+        });
+
+        return curr;
     }
 }

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/measurement.in" beforeDir="false" afterPath="$PROJECT_DIR$/measurement.in" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/measurement.out" beforeDir="false" afterPath="$PROJECT_DIR$/measurement.out" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/ArrayPractice/MissingInArray.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/CCCPractice/CCC14S3TheGenevaConfection.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/Main$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/Main.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/BalancedParenthesis.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/ImplementQueueWithStack.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/ReverseString.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/SoldierAndBananas.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/TheCelebrityProblem.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/TwoStacksWithOne.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/Tuple.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/BlockGame.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/BovineShuffle.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/Censoring.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/CircularBarn.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MeasuringTraffic.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MixingMilk.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MowingTheField.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/ShellGame.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/SpeedingTicket.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TeamTicTacToe.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheBucketList.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheCowSignal.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheLostCow.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/entry.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/BucketBrigade.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/DoYouKnowYourABCs.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/PromotionCounting.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Team.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Teleportation.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Watermelon.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/WeirdAlgorithm.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/WordProcessor.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;JasonZ-1&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,
+    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="2wdTpW0xLt3JDvf00PGNvQFZHRC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/media/jians/NVMe Data/Scripting"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="" />
+      <created>1746370634577</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1746370634577</updated>
+    </task>
+    <servers />
+  </component>
+</project>
