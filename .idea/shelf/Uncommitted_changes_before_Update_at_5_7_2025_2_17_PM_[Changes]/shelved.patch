@@ -1,0 +1,173 @@
+Index: src/Main.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>import java.util.*;\r\nimport java.io.*;\r\nimport java.lang.*;\r\n\r\npublic class Main {\r\n    public static void main(String[] args) throws IOException {\r\n        BufferedReader reader = new BufferedReader(new FileReader(\"measurement.in\"));//new InputStreamReader(System.in));\r\n        HashMap<String, Integer> data = new HashMap<>();\r\n        data.put(\"Bessie\", 7);\r\n        data.put(\"Elsie\", 7);\r\n        data.put(\"Mildred\", 7);\r\n        int n = Integer.parseInt(reader.readLine());\r\n        ArrayList<String[]> d = new ArrayList<>();\r\n\r\n        for (int i = 0; i < n; i++) {\r\n            String command = reader.readLine();\r\n            d.add(command.split(\" \"));\r\n        }\r\n        reader.close();\r\n\r\n        Comparator<String[]> a = new Comparator<String[]>() {\r\n            @Override\r\n            public int compare(String[] o1, String[] o2) {\r\n                return Integer.compare(Integer.parseInt(o1[0]), Integer.parseInt(o2[0]));\r\n            }\r\n        };\r\n\r\n        d.sort(a);\r\n        ArrayList<String> curr = refresh(data);\r\n        int count = 0;\r\n\r\n        for(String[] i : d) {\r\n            int num = data.get(i[1]) + Integer.parseInt(i[2]);\r\n            System.out.println(num + \"|\" + i[1]);\r\n            data.replace(i[1], num);\r\n            ArrayList<String> newCurr = refresh(data);\r\n\r\n            if(!curr.equals(newCurr)) {\r\n                count++;\r\n            }\r\n\r\n            curr = newCurr;\r\n        }\r\n\r\n        PrintWriter writer = new PrintWriter(\"measurement.out\");\r\n        writer.println(count);\r\n        writer.close();\r\n    }\r\n\r\n    private static ArrayList<String> refresh(HashMap<String, Integer> data) {\r\n        ArrayList<String> curr = new ArrayList<>();\r\n        int best = data.values().stream().mapToInt(i -> i).max().orElse(-1);\r\n\r\n        data.forEach((name, val) -> {\r\n            if (val == best) {\r\n                curr.add(name);\r\n            }\r\n        });\r\n\r\n        return curr;\r\n    }\r\n}\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/Main.java b/src/Main.java
+--- a/src/Main.java	(revision 394a5c602baa2899f07fc6f0cae1987e0228993c)
++++ b/src/Main.java	(date 1746459480824)
+@@ -4,59 +4,7 @@
+ 
+ public class Main {
+     public static void main(String[] args) throws IOException {
+-        BufferedReader reader = new BufferedReader(new FileReader("measurement.in"));//new InputStreamReader(System.in));
+-        HashMap<String, Integer> data = new HashMap<>();
+-        data.put("Bessie", 7);
+-        data.put("Elsie", 7);
+-        data.put("Mildred", 7);
+-        int n = Integer.parseInt(reader.readLine());
+-        ArrayList<String[]> d = new ArrayList<>();
+-
+-        for (int i = 0; i < n; i++) {
+-            String command = reader.readLine();
+-            d.add(command.split(" "));
+-        }
+-        reader.close();
+-
+-        Comparator<String[]> a = new Comparator<String[]>() {
+-            @Override
+-            public int compare(String[] o1, String[] o2) {
+-                return Integer.compare(Integer.parseInt(o1[0]), Integer.parseInt(o2[0]));
+-            }
+-        };
+-
+-        d.sort(a);
+-        ArrayList<String> curr = refresh(data);
+-        int count = 0;
+-
+-        for(String[] i : d) {
+-            int num = data.get(i[1]) + Integer.parseInt(i[2]);
+-            System.out.println(num + "|" + i[1]);
+-            data.replace(i[1], num);
+-            ArrayList<String> newCurr = refresh(data);
+-
+-            if(!curr.equals(newCurr)) {
+-                count++;
+-            }
+-
+-            curr = newCurr;
+-        }
+-
+-        PrintWriter writer = new PrintWriter("measurement.out");
+-        writer.println(count);
+-        writer.close();
+-    }
+-
+-    private static ArrayList<String> refresh(HashMap<String, Integer> data) {
+-        ArrayList<String> curr = new ArrayList<>();
+-        int best = data.values().stream().mapToInt(i -> i).max().orElse(-1);
+-
+-        data.forEach((name, val) -> {
+-            if (val == best) {
+-                curr.add(name);
+-            }
+-        });
+-
+-        return curr;
++        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
++        
+     }
+ }
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<project version=\"4\">\r\n  <component name=\"AutoImportSettings\">\r\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\r\n  </component>\r\n  <component name=\"ChangeListManager\">\r\n    <list default=\"true\" id=\"24fc774e-1f84-45f6-88ce-69e5fbf58c2b\" name=\"Changes\" comment=\"\">\r\n      <change beforePath=\"$PROJECT_DIR$/.idea/.gitignore\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/.idea/modules.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/modules.xml\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/.idea/vcs.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/vcs.xml\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/measurement.in\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/measurement.in\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/measurement.out\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/measurement.out\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/ArrayPractice/MissingInArray.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/CCCPractice/CCC14S3TheGenevaConfection.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/Main$1.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/Main.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/StackPractice/BalancedParenthesis.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/StackPractice/ImplementQueueWithStack.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/StackPractice/ReverseString.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/StackPractice/SoldierAndBananas.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/StackPractice/TheCelebrityProblem.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/StackPractice/TwoStacksWithOne.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/Tuple.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/BlockGame.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/BovineShuffle.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/Censoring.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/CircularBarn.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MeasuringTraffic.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MixingMilk.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MowingTheField.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/ShellGame.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/SpeedingTicket.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TeamTicTacToe.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheBucketList.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheCowSignal.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheLostCow.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/entry.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/BucketBrigade.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/DoYouKnowYourABCs.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/PromotionCounting.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Team.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Teleportation.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Watermelon.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/WeirdAlgorithm.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/WordProcessor.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/src/Main.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/Main.java\" afterDir=\"false\" />\r\n    </list>\r\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\r\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\r\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\r\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\r\n  </component>\r\n  <component name=\"FileTemplateManagerImpl\">\r\n    <option name=\"RECENT_TEMPLATES\">\r\n      <list>\r\n        <option value=\"Class\" />\r\n      </list>\r\n    </option>\r\n  </component>\r\n  <component name=\"Git.Settings\">\r\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\r\n  </component>\r\n  <component name=\"GitHubPullRequestSearchHistory\">{\r\n  &quot;lastFilter&quot;: {\r\n    &quot;state&quot;: &quot;OPEN&quot;,\r\n    &quot;assignee&quot;: &quot;JasonZ-1&quot;\r\n  }\r\n}</component>\r\n  <component name=\"GithubPullRequestsUISettings\">{\r\n  &quot;selectedUrlAndAccountId&quot;: {\r\n    &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,\r\n    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;\r\n  }\r\n}</component>\r\n  <component name=\"ProjectColorInfo\">{\r\n  &quot;customColor&quot;: &quot;&quot;,\r\n  &quot;associatedIndex&quot;: 5\r\n}</component>\r\n  <component name=\"ProjectId\" id=\"2wdTpW0xLt3JDvf00PGNvQFZHRC\" />\r\n  <component name=\"ProjectViewState\">\r\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\r\n    <option name=\"showLibraryContents\" value=\"true\" />\r\n  </component>\r\n  <component name=\"PropertiesComponent\"><![CDATA[{\r\n  \"keyToString\": {\r\n    \"Application.Main.executor\": \"Run\",\r\n    \"ModuleVcsDetector.initialDetectionPerformed\": \"true\",\r\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\r\n    \"RunOnceActivity.git.unshallow\": \"true\",\r\n    \"git-widget-placeholder\": \"main\",\r\n    \"last_opened_file_path\": \"/media/jians/NVMe Data/Scripting\"\r\n  }\r\n}]]></component>\r\n  <component name=\"TaskManager\">\r\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\r\n      <changelist id=\"24fc774e-1f84-45f6-88ce-69e5fbf58c2b\" name=\"Changes\" comment=\"\" />\r\n      <created>1746370634577</created>\r\n      <option name=\"number\" value=\"Default\" />\r\n      <option name=\"presentableId\" value=\"Default\" />\r\n      <updated>1746370634577</updated>\r\n    </task>\r\n    <servers />\r\n  </component>\r\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision 394a5c602baa2899f07fc6f0cae1987e0228993c)
++++ b/.idea/workspace.xml	(date 1746459458614)
+@@ -4,45 +4,8 @@
+     <option name="autoReloadType" value="SELECTIVE" />
+   </component>
+   <component name="ChangeListManager">
+-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="">
+-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/measurement.in" beforeDir="false" afterPath="$PROJECT_DIR$/measurement.in" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/measurement.out" beforeDir="false" afterPath="$PROJECT_DIR$/measurement.out" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/ArrayPractice/MissingInArray.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/CCCPractice/CCC14S3TheGenevaConfection.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/Main$1.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/Main.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/BalancedParenthesis.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/ImplementQueueWithStack.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/ReverseString.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/SoldierAndBananas.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/TheCelebrityProblem.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/StackPractice/TwoStacksWithOne.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/Tuple.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/BlockGame.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/BovineShuffle.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/Censoring.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/CircularBarn.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MeasuringTraffic.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MixingMilk.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/MowingTheField.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/ShellGame.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/SpeedingTicket.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TeamTicTacToe.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheBucketList.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheCowSignal.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/TheLostCow.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/Bronze/Simulation/entry.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/BucketBrigade.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/DoYouKnowYourABCs.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/PromotionCounting.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Team.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Teleportation.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/Watermelon.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/WeirdAlgorithm.class" beforeDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/Java_Practice/USACOGuide/GettingStarted/WordProcessor.class" beforeDir="false" />
++    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="br">
++      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+@@ -81,16 +44,16 @@
+     <option name="hideEmptyMiddlePackages" value="true" />
+     <option name="showLibraryContents" value="true" />
+   </component>
+-  <component name="PropertiesComponent"><![CDATA[{
+-  "keyToString": {
+-    "Application.Main.executor": "Run",
+-    "ModuleVcsDetector.initialDetectionPerformed": "true",
+-    "RunOnceActivity.ShowReadmeOnStart": "true",
+-    "RunOnceActivity.git.unshallow": "true",
+-    "git-widget-placeholder": "main",
+-    "last_opened_file_path": "/media/jians/NVMe Data/Scripting"
++  <component name="PropertiesComponent">{
++  &quot;keyToString&quot;: {
++    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
++    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
++    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
++    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
++    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
++    &quot;last_opened_file_path&quot;: &quot;/media/jians/NVMe Data/Scripting&quot;
+   }
+-}]]></component>
++}</component>
+   <component name="TaskManager">
+     <task active="true" id="Default" summary="Default task">
+       <changelist id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="" />
+@@ -101,4 +64,15 @@
+     </task>
+     <servers />
+   </component>
++  <component name="Vcs.Log.Tabs.Properties">
++    <option name="TAB_STATES">
++      <map>
++        <entry key="MAIN">
++          <value>
++            <State />
++          </value>
++        </entry>
++      </map>
++    </option>
++  </component>
+ </project>
+\ No newline at end of file
