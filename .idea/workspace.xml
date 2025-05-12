@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="asd">
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/BasicCompleteSearch/DaisyChains.java" afterDir="false" />
+    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="bro">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
@@ -34,7 +33,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,
-    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;
+    &quot;accountId&quot;: &quot;6abbbe8c-5f6a-4c1e-a2ed-f9cd151a1c05&quot;
   }
 }</component>
   <component name="ProjectColorInfo">{
@@ -53,6 +52,7 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/media/jians/NVMe Data/Scripting&quot;
   }
 }</component>
@@ -64,35 +64,19 @@
       <option name="presentableId" value="Default" />
       <updated>1746370634577</updated>
     </task>
-    <task id="LOCAL-00001" summary="asd">
+    <task id="LOCAL-00001" summary="bro">
       <option name="closed" value="true" />
-      <created>1746373438062</created>
+      <created>1746645190753</created>
       <option name="number" value="00001" />
       <option name="presentableId" value="LOCAL-00001" />
       <option name="project" value="LOCAL" />
-      <updated>1746373438062</updated>
+      <updated>1746645190753</updated>
     </task>
-    <task id="LOCAL-00002" summary="asd">
-      <option name="closed" value="true" />
-      <created>1746373441819</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1746373441819</updated>
-    </task>
-    <task id="LOCAL-00003" summary="asd">
-      <option name="closed" value="true" />
-      <created>1746373467941</created>
-      <option name="number" value="00003" />
-      <option name="presentableId" value="LOCAL-00003" />
-      <option name="project" value="LOCAL" />
-      <updated>1746373467941</updated>
-    </task>
-    <option name="localTasksCounter" value="4" />
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="asd" />
-    <option name="LAST_COMMIT_MESSAGE" value="asd" />
+    <MESSAGE value="bro" />
+    <option name="LAST_COMMIT_MESSAGE" value="bro" />
   </component>
 </project>
