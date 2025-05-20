@@ -4,44 +4,53 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        BufferedReader reader = new BufferedReader(new FileReader("cownomics.in"));
-        String[] datas = reader.readLine().split(" ");
-        int n = Integer.parseInt(datas[0]);
-        int m = Integer.parseInt(datas[1]);
-
-        String[] genomesPlain = new String[n];
-        String[] genomesSpotted = new String[n];
-
-        for (int i = 0; i < n; i++) {
-            genomesSpotted[i] = reader.readLine();
-        }
-        for (int i = 0; i < n; i++) {
-            genomesPlain[i] = reader.readLine();
-        }
+        BufferedReader reader = new BufferedReader(new FileReader("circlecross.in"));//new InputStreamReader(System.in));
+        String data = reader.readLine();
         reader.close();
 
         int count = 0;
 
-        for (int i = 0; i < m; i++) {
-            Set<String> Plain = new HashSet<>();
-            Set<String> Spotted = new HashSet<>();
+        for (char i = 'A'; i < 'Z'; i++) {
+            int iloc1 = data.indexOf(i);
+            int iloc2 = data.lastIndexOf(i);
 
-            for (int j = 0; j < n; j++) {
-                Spotted.add(String.valueOf(genomesSpotted[j].charAt(i)));
-            }
-            for (int j = 0; j < n; j++) {
-                Plain.add(String.valueOf(genomesPlain[j].charAt(i)));
-            }
+            for (char j = (char) (i + 1); j <= 'Z'; j++) {
+                int jloc1 = data.indexOf(j);
+                int jloc2 = data.lastIndexOf(j);
 
-            Plain.retainAll(Spotted);
-            if (Plain.isEmpty()) {
-                count++;
+                char next = 0;
+                int counter = 0;
+
+                for (int k = 0; k < 52; k++) {
+                    char at = data.charAt(k);
+
+                    if (next == 0 && (at == j || at == i)) {
+                        next = at == j ? i : j;
+                        counter++;
+                        continue;
+                    }
+
+                    if (at == j && next == j) {
+                        next = i;
+                        counter++;
+                    } else if (at == j) break;
+
+                    if (at == i && next == i) {
+                        next = j;
+                        counter++;
+                    } else if (at == i) break;
+
+                    if (counter == 4) {
+                        count++;
+                        break;
+                    }
+                }
             }
         }
 
-        PrintWriter writer = new PrintWriter("cownomics.out");
-        writer.println(count);
         System.out.println(count);
+        PrintWriter writer = new PrintWriter("circlecross.out");
+        writer.println(count);
         writer.close();
     }
 }

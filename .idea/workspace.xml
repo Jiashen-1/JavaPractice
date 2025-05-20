@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="finish cowgenmcis" />
+    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="bro">
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_5_7_2025_2_17_PM_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_5_7_2025_2_17_PM__Changes_.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -30,7 +35,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,
-    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;
+    &quot;accountId&quot;: &quot;6abbbe8c-5f6a-4c1e-a2ed-f9cd151a1c05&quot;
   }
 }</component>
   <component name="ProjectColorInfo">{
@@ -49,14 +54,10 @@
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;/media/jians/NVMe Data/Scripting&quot;
   }
 }</component>
-  <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$" />
-    </key>
-  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="" />
@@ -65,53 +66,35 @@
       <option name="presentableId" value="Default" />
       <updated>1746370634577</updated>
     </task>
-    <task id="LOCAL-00001" summary="asd">
+    <task id="LOCAL-00001" summary="bro">
       <option name="closed" value="true" />
-      <created>1746373438062</created>
+      <created>1746645190753</created>
       <option name="number" value="00001" />
       <option name="presentableId" value="LOCAL-00001" />
       <option name="project" value="LOCAL" />
-      <updated>1746373438062</updated>
+      <updated>1746645190753</updated>
     </task>
-    <task id="LOCAL-00002" summary="asd">
+    <task id="LOCAL-00002" summary="bro">
       <option name="closed" value="true" />
-      <created>1746373441819</created>
+      <created>1747070434955</created>
       <option name="number" value="00002" />
       <option name="presentableId" value="LOCAL-00002" />
       <option name="project" value="LOCAL" />
-      <updated>1746373441819</updated>
+      <updated>1747070434957</updated>
     </task>
-    <task id="LOCAL-00003" summary="asd">
+    <task id="LOCAL-00003" summary="bro">
       <option name="closed" value="true" />
-      <created>1746373467941</created>
+      <created>1747070442702</created>
       <option name="number" value="00003" />
       <option name="presentableId" value="LOCAL-00003" />
       <option name="project" value="LOCAL" />
-      <updated>1746373467941</updated>
+      <updated>1747070442702</updated>
     </task>
-    <task id="LOCAL-00004" summary="finish cowgymnastics">
-      <option name="closed" value="true" />
-      <created>1747095292890</created>
-      <option name="number" value="00004" />
-      <option name="presentableId" value="LOCAL-00004" />
-      <option name="project" value="LOCAL" />
-      <updated>1747095292890</updated>
-    </task>
-    <task id="LOCAL-00005" summary="finish cowgenmcis">
-      <option name="closed" value="true" />
-      <created>1747182827115</created>
-      <option name="number" value="00005" />
-      <option name="presentableId" value="LOCAL-00005" />
-      <option name="project" value="LOCAL" />
-      <updated>1747182827115</updated>
-    </task>
-    <option name="localTasksCounter" value="6" />
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="asd" />
-    <MESSAGE value="finish cowgymnastics" />
-    <MESSAGE value="finish cowgenmcis" />
-    <option name="LAST_COMMIT_MESSAGE" value="finish cowgenmcis" />
+    <MESSAGE value="bro" />
+    <option name="LAST_COMMIT_MESSAGE" value="bro" />
   </component>
 </project>
