@@ -4,7 +4,7 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        BufferedReader reader = new BufferedReader(new FileReader("cownomics.in"));//new InputStreamReader(System.in));
+        BufferedReader reader = new BufferedReader(new FileReader("balancing.in"));//new InputStreamReader(System.in));
 
     }
 }
