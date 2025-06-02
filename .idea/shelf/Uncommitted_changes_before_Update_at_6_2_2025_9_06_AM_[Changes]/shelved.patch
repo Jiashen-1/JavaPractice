@@ -1,0 +1,241 @@
+Index: src/Main.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>import java.io.*;\r\nimport java.lang.*;\r\nimport java.util.*;\r\n\r\npublic class Main {\r\n    public static void main(String[] args) throws IOException {\r\n        BufferedReader reader = new BufferedReader(new FileReader(\"balancing.in\"));//new InputStreamReader(System.in));\r\n\r\n    }\r\n}\r\n\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/Main.java b/src/Main.java
+--- a/src/Main.java	(revision f0ae17ccbb830b4a6357327667486f11ad3a4cbb)
++++ b/src/Main.java	(date 1748029715014)
+@@ -4,8 +4,20 @@
+ 
+ public class Main {
+     public static void main(String[] args) throws IOException {
+-        BufferedReader reader = new BufferedReader(new FileReader("balancing.in"));//new InputStreamReader(System.in));
++        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));//new FileReader("balancing.in"));
++        String a = reader.readLine();
++        String b = reader.readLine();
++
++        for (int i = 0; i < b.length(); i++) {
++            if (a.contains(b)) {
++                System.out.println("yes");
++                return;
++            }
+ 
++            b = b.charAt(b.length()-1) + b.substring(0, b.length() - 2);
++        }
++
++        System.out.println("no");
+     }
+ }
+ 
+Index: src/USACOGuide/BasicCompleteSearch/LoadBalancing.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package USACOGuide.BasicCompleteSearch;\r\n\r\nimport java.io.*;\r\nimport java.lang.*;\r\nimport java.util.*;\r\n\r\nclass Cow {\r\n    public int x;\r\n    public int y;\r\n\r\n    public Cow(int x, int y) {\r\n        this.x = x;\r\n        this.y = y;\r\n    }\r\n}\r\n\r\npublic class LoadBalancing{\r\n    public static void main(String[] args) throws IOException {\r\n        BufferedReader reader = new BufferedReader(new FileReader(\"balancing.in\"));//new InputStreamReader(System.in));\r\n        StringTokenizer n_b = new StringTokenizer(reader.readLine());\r\n        int n = Integer.parseInt(n_b.nextToken());\r\n        int b = Integer.parseInt(n_b.nextToken());\r\n\r\n        int maximum = n;\r\n\r\n        ArrayList<Cow> cows = new ArrayList<>();\r\n\r\n        for (int i = 0; i < n; i++) {\r\n            StringTokenizer a = new StringTokenizer(reader.readLine());\r\n            int x = Integer.parseInt(a.nextToken());\r\n            int y = Integer.parseInt(a.nextToken());\r\n\r\n            cows.add(new Cow(x, y));\r\n        }\r\n\r\n        reader.close();\r\n\r\n        for (Cow cow: cows) {\r\n            for (Cow cowerer: cows) {\r\n                int q1 = 0;\r\n                int q2 = 0;\r\n                int q3 = 0;\r\n                int q4 = 0;\r\n\r\n                int xAxis = cow.x + 1;\r\n                int yAxis = cowerer.y + 1;\r\n\r\n                if (xAxis < 0 || yAxis < 0) continue;\r\n\r\n                for (Cow cower: cows) {\r\n                    if (cower.x > xAxis && cower.y > yAxis) q1++;\r\n                    else if (cower.x < xAxis && cower.y > yAxis) q2++;\r\n                    else if (cower.x < xAxis && cower.y < yAxis) q3++;\r\n                    else if (cower.x > xAxis && cower.y < yAxis) q4++;\r\n                }\r\n\r\n                int m = Math.max(q1, Math.max(q2, Math.max(q3, q4)));\r\n\r\n                maximum = Math.min(m, maximum);\r\n            }\r\n\r\n        }\r\n\r\n        PrintWriter writer = new PrintWriter(\"balancing.out\");\r\n        writer.println(maximum);\r\n        writer.close();\r\n    }\r\n}\r\n\r\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/USACOGuide/BasicCompleteSearch/LoadBalancing.java b/src/USACOGuide/BasicCompleteSearch/LoadBalancing.java
+--- a/src/USACOGuide/BasicCompleteSearch/LoadBalancing.java	(revision f0ae17ccbb830b4a6357327667486f11ad3a4cbb)
++++ b/src/USACOGuide/BasicCompleteSearch/LoadBalancing.java	(date 1748030034985)
+@@ -4,11 +4,11 @@
+ import java.lang.*;
+ import java.util.*;
+ 
+-class Cow {
++class cow {
+     public int x;
+     public int y;
+ 
+-    public Cow(int x, int y) {
++    public cow(String x, int y) {
+         this.x = x;
+         this.y = y;
+     }
+@@ -23,20 +23,20 @@
+ 
+         int maximum = n;
+ 
+-        ArrayList<Cow> cows = new ArrayList<>();
++        ArrayList<cow> cows = new ArrayList<>();
+ 
+         for (int i = 0; i < n; i++) {
+             StringTokenizer a = new StringTokenizer(reader.readLine());
+             int x = Integer.parseInt(a.nextToken());
+             int y = Integer.parseInt(a.nextToken());
+ 
+-            cows.add(new Cow(x, y));
++            cows.add(new cow(x, y));
+         }
+ 
+         reader.close();
+ 
+-        for (Cow cow: cows) {
+-            for (Cow cowerer: cows) {
++        for (cow cow: cows) {
++            for (cow cowerer: cows) {
+                 int q1 = 0;
+                 int q2 = 0;
+                 int q3 = 0;
+@@ -47,7 +47,7 @@
+ 
+                 if (xAxis < 0 || yAxis < 0) continue;
+ 
+-                for (Cow cower: cows) {
++                for (cow cower: cows) {
+                     if (cower.x > xAxis && cower.y > yAxis) q1++;
+                     else if (cower.x < xAxis && cower.y > yAxis) q2++;
+                     else if (cower.x < xAxis && cower.y < yAxis) q3++;
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<project version=\"4\">\r\n  <component name=\"AutoImportSettings\">\r\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\r\n  </component>\r\n  <component name=\"ChangeListManager\">\r\n    <list default=\"true\" id=\"24fc774e-1f84-45f6-88ce-69e5fbf58c2b\" name=\"Changes\" comment=\"bro i did it\">\r\n      <change afterPath=\"$PROJECT_DIR$/balancing.in\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/.idea/workspace.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/workspace.xml\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/JavaPractice/Main.class\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/out/production/JavaPractice/Main.class\" afterDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/out/production/JavaPractice/triad.class\" beforeDir=\"false\" />\r\n      <change beforePath=\"$PROJECT_DIR$/src/Main.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/Main.java\" afterDir=\"false\" />\r\n    </list>\r\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\r\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\r\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\r\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\r\n  </component>\r\n  <component name=\"FileTemplateManagerImpl\">\r\n    <option name=\"RECENT_TEMPLATES\">\r\n      <list>\r\n        <option value=\"Class\" />\r\n      </list>\r\n    </option>\r\n  </component>\r\n  <component name=\"Git.Settings\">\r\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\r\n    <option name=\"UPDATE_TYPE\" value=\"REBASE\" />\r\n  </component>\r\n  <component name=\"GitHubPullRequestSearchHistory\">{\r\n  &quot;lastFilter&quot;: {\r\n    &quot;state&quot;: &quot;OPEN&quot;,\r\n    &quot;assignee&quot;: &quot;JasonZ-1&quot;\r\n  }\r\n}</component>\r\n  <component name=\"GithubPullRequestsUISettings\">{\r\n  &quot;selectedUrlAndAccountId&quot;: {\r\n    &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,\r\n    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;\r\n  }\r\n}</component>\r\n  <component name=\"ProjectColorInfo\">{\r\n  &quot;customColor&quot;: &quot;&quot;,\r\n  &quot;associatedIndex&quot;: 5\r\n}</component>\r\n  <component name=\"ProjectId\" id=\"2wdTpW0xLt3JDvf00PGNvQFZHRC\" />\r\n  <component name=\"ProjectViewState\">\r\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\r\n    <option name=\"showLibraryContents\" value=\"true\" />\r\n  </component>\r\n  <component name=\"PropertiesComponent\"><![CDATA[{\r\n  \"keyToString\": {\r\n    \"Application.Main.executor\": \"Run\",\r\n    \"ModuleVcsDetector.initialDetectionPerformed\": \"true\",\r\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\r\n    \"RunOnceActivity.git.unshallow\": \"true\",\r\n    \"git-widget-placeholder\": \"main\",\r\n    \"ignore.virus.scanning.warn.message\": \"true\",\r\n    \"last_opened_file_path\": \"/media/jians/NVMe Data/Scripting\",\r\n    \"settings.editor.selected.configurable\": \"preferences.sourceCode.Java\"\r\n  }\r\n}]]></component>\r\n  <component name=\"RecentsManager\">\r\n    <key name=\"ExtractSuperBase.RECENT_KEYS\">\r\n      <recent name=\"\" />\r\n    </key>\r\n  </component>\r\n  <component name=\"TaskManager\">\r\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\r\n      <changelist id=\"24fc774e-1f84-45f6-88ce-69e5fbf58c2b\" name=\"Changes\" comment=\"\" />\r\n      <created>1746370634577</created>\r\n      <option name=\"number\" value=\"Default\" />\r\n      <option name=\"presentableId\" value=\"Default\" />\r\n      <updated>1746370634577</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00001\" summary=\"bro\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1746645190753</created>\r\n      <option name=\"number\" value=\"00001\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00001\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1746645190753</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00002\" summary=\"bro\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1747070434955</created>\r\n      <option name=\"number\" value=\"00002\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00002\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1747070434957</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00003\" summary=\"bro\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1747070442702</created>\r\n      <option name=\"number\" value=\"00003\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00003\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1747070442702</updated>\r\n    </task>\r\n    <task id=\"LOCAL-00004\" summary=\"bro i did it\">\r\n      <option name=\"closed\" value=\"true\" />\r\n      <created>1747788569624</created>\r\n      <option name=\"number\" value=\"00004\" />\r\n      <option name=\"presentableId\" value=\"LOCAL-00004\" />\r\n      <option name=\"project\" value=\"LOCAL\" />\r\n      <updated>1747788569624</updated>\r\n    </task>\r\n    <option name=\"localTasksCounter\" value=\"5\" />\r\n    <servers />\r\n  </component>\r\n  <component name=\"VcsManagerConfiguration\">\r\n    <MESSAGE value=\"bro\" />\r\n    <MESSAGE value=\"bro i did it\" />\r\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"bro i did it\" />\r\n  </component>\r\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision f0ae17ccbb830b4a6357327667486f11ad3a4cbb)
++++ b/.idea/workspace.xml	(date 1748043406801)
+@@ -4,12 +4,20 @@
+     <option name="autoReloadType" value="SELECTIVE" />
+   </component>
+   <component name="ChangeListManager">
+-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="bro i did it">
+-      <change afterPath="$PROJECT_DIR$/balancing.in" afterDir="false" />
++    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="bro">
+       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/triad.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomics.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomicsHard.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CountingLiars$1.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CountingLiars.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/Cow.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CowGymnastics.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/WhyDidTheCowCrossTheRoad2.class" beforeDir="false" />
++      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/triad.class" beforeDir="false" />
+       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/src/USACOGuide/BasicCompleteSearch/CountingLiars.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/BasicCompleteSearch/CountingLiars.java" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/src/USACOGuide/BasicCompleteSearch/LoadBalancing.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/BasicCompleteSearch/LoadBalancing.java" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+@@ -36,7 +44,7 @@
+   <component name="GithubPullRequestsUISettings">{
+   &quot;selectedUrlAndAccountId&quot;: {
+     &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,
+-    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;
++    &quot;accountId&quot;: &quot;6abbbe8c-5f6a-4c1e-a2ed-f9cd151a1c05&quot;
+   }
+ }</component>
+   <component name="ProjectColorInfo">{
+@@ -48,23 +56,17 @@
+     <option name="hideEmptyMiddlePackages" value="true" />
+     <option name="showLibraryContents" value="true" />
+   </component>
+-  <component name="PropertiesComponent"><![CDATA[{
+-  "keyToString": {
+-    "Application.Main.executor": "Run",
+-    "ModuleVcsDetector.initialDetectionPerformed": "true",
+-    "RunOnceActivity.ShowReadmeOnStart": "true",
+-    "RunOnceActivity.git.unshallow": "true",
+-    "git-widget-placeholder": "main",
+-    "ignore.virus.scanning.warn.message": "true",
+-    "last_opened_file_path": "/media/jians/NVMe Data/Scripting",
+-    "settings.editor.selected.configurable": "preferences.sourceCode.Java"
+-  }
+-}]]></component>
+-  <component name="RecentsManager">
+-    <key name="ExtractSuperBase.RECENT_KEYS">
+-      <recent name="" />
+-    </key>
+-  </component>
++  <component name="PropertiesComponent">{
++  &quot;keyToString&quot;: {
++    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
++    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
++    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
++    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
++    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
++    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
++    &quot;last_opened_file_path&quot;: &quot;/media/jians/NVMe Data/Scripting&quot;
++  }
++}</component>
+   <component name="TaskManager">
+     <task active="true" id="Default" summary="Default task">
+       <changelist id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="" />
+@@ -97,20 +99,11 @@
+       <option name="project" value="LOCAL" />
+       <updated>1747070442702</updated>
+     </task>
+-    <task id="LOCAL-00004" summary="bro i did it">
+-      <option name="closed" value="true" />
+-      <created>1747788569624</created>
+-      <option name="number" value="00004" />
+-      <option name="presentableId" value="LOCAL-00004" />
+-      <option name="project" value="LOCAL" />
+-      <updated>1747788569624</updated>
+-    </task>
+-    <option name="localTasksCounter" value="5" />
++    <option name="localTasksCounter" value="4" />
+     <servers />
+   </component>
+   <component name="VcsManagerConfiguration">
+     <MESSAGE value="bro" />
+-    <MESSAGE value="bro i did it" />
+-    <option name="LAST_COMMIT_MESSAGE" value="bro i did it" />
++    <option name="LAST_COMMIT_MESSAGE" value="bro" />
+   </component>
+ </project>
+\ No newline at end of file
+Index: src/USACOGuide/BasicCompleteSearch/CountingLiars.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package USACOGuide.BasicCompleteSearch;\r\n\r\nimport java.io.*;\r\nimport java.lang.*;\r\nimport java.util.*;\r\n\r\npublic class CountingLiars {\r\n    public static void main(String[] args) throws IOException {\r\n        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));\r\n        int n = Integer.parseInt(reader.readLine());\r\n\r\n        ArrayList<Cow> data = new ArrayList<>();\r\n\r\n        for (int i = 0; i < n; i++) {\r\n            StringTokenizer d = new StringTokenizer(reader.readLine());\r\n            Cow cow = new Cow(d.nextToken(), Integer.parseInt(d.nextToken()));\r\n\r\n            data.add(cow);\r\n        }\r\n\r\n        Comparator<Cow> comparator = new Comparator<Cow>() {\r\n            @Override\r\n            public int compare(Cow o1, Cow o2) {\r\n                return Integer.compare(o1.val, o2.val);\r\n            }\r\n        };\r\n\r\n        data.sort(comparator);\r\n\r\n        int min = 1000000000;\r\n\r\n        for(int i = 0; i < data.size(); i++) {\r\n            Cow cow = data.get(i);\r\n            int position = cow.val;\r\n            int num = 0;\r\n\r\n            for (int j = 0; j < data.size(); j++) {\r\n                Cow cow2 = data.get(j);\r\n                if(j != i) {\r\n                    if (cow2.val > position && cow2.dir.equals(\"G\")) {\r\n                        num++;\r\n                    } else if (cow2.val < position && cow2.dir.equals(\"L\")) {\r\n                        num++;\r\n                    }\r\n                }\r\n            }\r\n\r\n            if (num < min) {\r\n                min = num;\r\n            }\r\n        }\r\n\r\n        System.out.println(min);\r\n    }\r\n}\r\n\r\nclass Cow {\r\n    public int val;\r\n    public String dir;\r\n\r\n    public Cow(String dir, int val) {\r\n        this.val = val;\r\n        this.dir = dir;\r\n    }\r\n}
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/USACOGuide/BasicCompleteSearch/CountingLiars.java b/src/USACOGuide/BasicCompleteSearch/CountingLiars.java
+--- a/src/USACOGuide/BasicCompleteSearch/CountingLiars.java	(revision f0ae17ccbb830b4a6357327667486f11ad3a4cbb)
++++ b/src/USACOGuide/BasicCompleteSearch/CountingLiars.java	(date 1748029878438)
+@@ -9,18 +9,18 @@
+         BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+         int n = Integer.parseInt(reader.readLine());
+ 
+-        ArrayList<Cow> data = new ArrayList<>();
++        ArrayList<cow> data = new ArrayList<>();
+ 
+         for (int i = 0; i < n; i++) {
+             StringTokenizer d = new StringTokenizer(reader.readLine());
+-            Cow cow = new Cow(d.nextToken(), Integer.parseInt(d.nextToken()));
++            cow cow = new cow(d.nextToken(), Integer.parseInt(d.nextToken()));
+ 
+             data.add(cow);
+         }
+ 
+-        Comparator<Cow> comparator = new Comparator<Cow>() {
++        Comparator<cow> comparator = new Comparator<cow>() {
+             @Override
+-            public int compare(Cow o1, Cow o2) {
++            public int compare(cow o1, cow o2) {
+                 return Integer.compare(o1.val, o2.val);
+             }
+         };
+@@ -30,12 +30,12 @@
+         int min = 1000000000;
+ 
+         for(int i = 0; i < data.size(); i++) {
+-            Cow cow = data.get(i);
++            cow cow = data.get(i);
+             int position = cow.val;
+             int num = 0;
+ 
+             for (int j = 0; j < data.size(); j++) {
+-                Cow cow2 = data.get(j);
++                cow cow2 = data.get(j);
+                 if(j != i) {
+                     if (cow2.val > position && cow2.dir.equals("G")) {
+                         num++;
