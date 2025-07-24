@@ -1,4 +1,4 @@
-package USACOGuide.Bronze.Simulation;
+package USACOGuide.Simulation;
 
 import java.util.*;
 import java.io.*;
