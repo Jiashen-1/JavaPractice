@@ -5,46 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="lets go">
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/Graphs/MilkFactorySolution1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/Graphs/MilkFactorySolution2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/Graphs/SwapitySwap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/Graphs/TheGreatRevegetation.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/GreedyAlgorithms/EvenMoreOddPhotos.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/RectangleGeometry/BlockedBillboard.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/USACOGuide/RectangleGeometry/FencePainting.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/characterReplacement.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/countSubArrayProductLessThanK.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/longestUniqueSubstr.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/maxSumWithK.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/minRemovals.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/numberOfSubarrays.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/search.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/substrCount.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/TwoPointer/hasTripletSum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/TwoPointer/tripletFamily.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/USACOGuide/RectangleGeometry/BlockedBillboard2.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/BlockGame.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/BovineShuffle.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/Censoring.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/CircularBarn.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/MeasuringTraffic.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/MilkMeasurement$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/MilkMeasurement.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/MixingMilk.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/MowingTheField.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/ShellGame.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/SpeedingTicket.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/TeamTicTacToe.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/TheBucketList.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/TheCowSignal.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/TheLostCow.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Bronze/Simulation/entry.class" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/BlockGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/BlockGame.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/BovineShuffle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/BovineShuffle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/Censoring.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/Censoring.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/CircularBarn.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/CircularBarn.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/MeasuringTraffic.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/MeasuringTraffic.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/MilkMeasurement.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/MilkMeasurement.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/MixingMilk.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/MixingMilk.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/MowingTheField.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/MowingTheField.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/ShellGame.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/ShellGame.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/SpeedingTicket.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/SpeedingTicket.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/TeamTicTacToe.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/TeamTicTacToe.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/TheBucketList.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/TheBucketList.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/TheCowSignal.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/TheCowSignal.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Bronze/Simulation/TheLostCow.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/TheLostCow.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -83,20 +57,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.FencePainting.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LivestockLineup.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/media/jians/NVMe Data/Scripting&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.FencePainting.executor": "Run",
+    "Application.LivestockLineup.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.characterReplacement.executor": "Run",
+    "Application.countSubArrayProductLessThanK.executor": "Run",
+    "Application.countSubstr.executor": "Debug",
+    "Application.maxSumWithK.executor": "Run",
+    "Application.minRemovals.executor": "Run",
+    "Application.numberOfSubarrays.executor": "Run",
+    "Application.search.executor": "Run",
+    "Application.substrCount.executor": "Run",
+    "Application.tripletFamily.executor": "Debug",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/media/jians/NVMe Data/Scripting",
+    "settings.editor.selected.configurable": "preferences.sourceCode"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="ExtractSuperBase.RECENT_KEYS">
       <recent name="" />
@@ -241,7 +225,23 @@
       <option name="project" value="LOCAL" />
       <updated>1752181952688</updated>
     </task>
-    <option name="localTasksCounter" value="17" />
+    <task id="LOCAL-00017" summary="lets go">
+      <option name="closed" value="true" />
+      <created>1753380712738</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1753380712738</updated>
+    </task>
+    <task id="LOCAL-00018" summary="lets go">
+      <option name="closed" value="true" />
+      <created>1753380716699</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1753380716699</updated>
+    </task>
+    <option name="localTasksCounter" value="19" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -266,5 +266,15 @@
     <MESSAGE value="ben" />
     <MESSAGE value="lets go" />
     <option name="LAST_COMMIT_MESSAGE" value="lets go" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.StringIndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
