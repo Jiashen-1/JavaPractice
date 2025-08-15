@@ -4,15 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="lets go">
-      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/canSplit.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/equalSumSpan.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/findEquilibrium.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/findsum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/maxOccurred.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/productExceptSelf.java" afterDir="false" />
+    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/KadanesAlgorithm/maxCircularSum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/KadanesAlgorithm/maxSubstring.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/maxSumWithK.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/maxSumWithK.class" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,6 +22,11 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="UPDATE_TYPE" value="REBASE" />
   </component>
@@ -39,7 +39,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,
-    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;
+    &quot;accountId&quot;: &quot;6abbbe8c-5f6a-4c1e-a2ed-f9cd151a1c05&quot;
   }
 }</component>
   <component name="ProjectColorInfo">{
@@ -51,37 +51,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.FencePainting.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LivestockLineup.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.characterReplacement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.countSubArrayProductLessThanK.executor&quot;: &quot;Run&quot;,
-    &quot;Application.countSubstr.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.equalSumSpan.executor&quot;: &quot;Run&quot;,
-    &quot;Application.maxSumWithK.executor&quot;: &quot;Run&quot;,
-    &quot;Application.minRemovals.executor&quot;: &quot;Run&quot;,
-    &quot;Application.numberOfSubarrays.executor&quot;: &quot;Run&quot;,
-    &quot;Application.search.executor&quot;: &quot;Run&quot;,
-    &quot;Application.substrCount.executor&quot;: &quot;Run&quot;,
-    &quot;Application.tripletFamily.executor&quot;: &quot;Debug&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/media/jians/NVMe Data/Scripting&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.sourceCode&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.maxCircularSum.executor": "Run",
+    "Application.maxRectSum.executor": "Run",
+    "Application.maxSubstring.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "Jaspire515",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "/media/jians/NVMe Data/Scripting",
+    "settings.editor.selected.configurable": "preferences.sourceCode"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="ExtractSuperBase.RECENT_KEYS">
       <recent name="" />
-    </key>
-    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
-      <recent name="USACOGuide" />
     </key>
   </component>
   <component name="TaskManager">
@@ -172,120 +159,32 @@
       <option name="project" value="LOCAL" />
       <updated>1748706302396</updated>
     </task>
-    <task id="LOCAL-00011" summary="lets go">
+    <task id="LOCAL-00011" summary="ben">
       <option name="closed" value="true" />
-      <created>1749256717745</created>
+      <created>1749148855879</created>
       <option name="number" value="00011" />
       <option name="presentableId" value="LOCAL-00011" />
       <option name="project" value="LOCAL" />
-      <updated>1749256717745</updated>
+      <updated>1749148855879</updated>
     </task>
-    <task id="LOCAL-00012" summary="lets go">
+    <task id="LOCAL-00012" summary="ben">
       <option name="closed" value="true" />
-      <created>1749594085873</created>
+      <created>1755265760721</created>
       <option name="number" value="00012" />
       <option name="presentableId" value="LOCAL-00012" />
       <option name="project" value="LOCAL" />
-      <updated>1749594085873</updated>
+      <updated>1755265760721</updated>
     </task>
-    <task id="LOCAL-00013" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1749602120297</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1749602120297</updated>
-    </task>
-    <task id="LOCAL-00014" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1750120442254</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1750120442254</updated>
-    </task>
-    <task id="LOCAL-00015" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1752021524942</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1752021524942</updated>
-    </task>
-    <task id="LOCAL-00016" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1752181952688</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1752181952688</updated>
-    </task>
-    <task id="LOCAL-00017" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1753380712738</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1753380712738</updated>
-    </task>
-    <task id="LOCAL-00018" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1753380716699</created>
-      <option name="number" value="00018" />
-      <option name="presentableId" value="LOCAL-00018" />
-      <option name="project" value="LOCAL" />
-      <updated>1753380716699</updated>
-    </task>
-    <task id="LOCAL-00019" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1754923030348</created>
-      <option name="number" value="00019" />
-      <option name="presentableId" value="LOCAL-00019" />
-      <option name="project" value="LOCAL" />
-      <updated>1754923030348</updated>
-    </task>
-    <task id="LOCAL-00020" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1754923037033</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
-      <option name="project" value="LOCAL" />
-      <updated>1754923037033</updated>
-    </task>
-    <option name="localTasksCounter" value="21" />
+    <option name="localTasksCounter" value="13" />
     <servers />
-  </component>
-  <component name="UnknownFeatures">
-    <option featureType="com.intellij.fileTypeFactory" implementationName="*.in" />
-  </component>
-  <component name="Vcs.Log.Tabs.Properties">
-    <option name="TAB_STATES">
-      <map>
-        <entry key="MAIN">
-          <value>
-            <State />
-          </value>
-        </entry>
-      </map>
-    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="bro" />
     <MESSAGE value="bro i did it" />
     <MESSAGE value="working on tracking" />
     <MESSAGE value="done tracking!" />
-    <MESSAGE value="ben" />
     <MESSAGE value="lets go" />
-    <option name="LAST_COMMIT_MESSAGE" value="lets go" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <breakpoint enabled="true" type="java-exception">
-          <properties class="java.lang.StringIndexOutOfBoundsException" package="java.lang" />
-          <option name="timeStamp" value="2" />
-        </breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+    <MESSAGE value="ben" />
+    <option name="LAST_COMMIT_MESSAGE" value="ben" />
   </component>
 </project>
