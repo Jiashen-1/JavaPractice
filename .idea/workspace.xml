@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="lets go">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/BacktoSchool24P1.java" afterDir="false" />
+    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO2019FebruaryBronzeP2TheGreatRevegetation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO2024JanuaryBronzeP2Cannonball.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC25S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC25S1.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -22,8 +22,12 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
-    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -34,7 +38,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,
-    &quot;accountId&quot;: &quot;9e7faffe-b095-48ca-83d8-2e3792f93b8b&quot;
+    &quot;accountId&quot;: &quot;6abbbe8c-5f6a-4c1e-a2ed-f9cd151a1c05&quot;
   }
 }</component>
   <component name="ProjectColorInfo">{
@@ -48,38 +52,29 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
-    "Application.BacktoSchool24P1.executor": "Run",
     "Application.CCC25S1.executor": "Run",
-    "Application.FencePainting.executor": "Run",
-    "Application.LivestockLineup.executor": "Run",
     "Application.Main.executor": "Run",
-    "Application.characterReplacement.executor": "Run",
-    "Application.countSubArrayProductLessThanK.executor": "Run",
-    "Application.countSubstr.executor": "Debug",
-    "Application.equalSumSpan.executor": "Run",
-    "Application.isBST.executor": "Run",
-    "Application.maxSumWithK.executor": "Run",
-    "Application.minRemovals.executor": "Run",
-    "Application.numberOfSubarrays.executor": "Run",
-    "Application.search.executor": "Run",
-    "Application.substrCount.executor": "Run",
-    "Application.tripletFamily.executor": "Debug",
+    "Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor": "Run",
+    "Application.USACO2024JanuaryBronzeP2Cannonball.executor": "Run",
+    "Application.maxCircularSum.executor": "Run",
+    "Application.maxRectSum.executor": "Run",
+    "Application.maxSubstring.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/media/jians/NVMe Data/Scripting",
-    "settings.editor.selected.configurable": "preferences.sourceCode"
+    "last_opened_file_path": "C:/Users/jians/Documents/Scripting/Java_Practice",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "settings.sync"
   }
 }]]></component>
   <component name="RecentsManager">
     <key name="ExtractSuperBase.RECENT_KEYS">
       <recent name="" />
-    </key>
-    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
-      <recent name="USACOGuide" />
     </key>
   </component>
   <component name="TaskManager">
@@ -170,91 +165,24 @@
       <option name="project" value="LOCAL" />
       <updated>1748706302396</updated>
     </task>
-    <task id="LOCAL-00011" summary="lets go">
+    <task id="LOCAL-00011" summary="ben">
       <option name="closed" value="true" />
-      <created>1749256717745</created>
+      <created>1749148855879</created>
       <option name="number" value="00011" />
       <option name="presentableId" value="LOCAL-00011" />
       <option name="project" value="LOCAL" />
-      <updated>1749256717745</updated>
+      <updated>1749148855879</updated>
     </task>
-    <task id="LOCAL-00012" summary="lets go">
+    <task id="LOCAL-00012" summary="ben">
       <option name="closed" value="true" />
-      <created>1749594085873</created>
+      <created>1755265760721</created>
       <option name="number" value="00012" />
       <option name="presentableId" value="LOCAL-00012" />
       <option name="project" value="LOCAL" />
-      <updated>1749594085873</updated>
+      <updated>1755265760721</updated>
     </task>
-    <task id="LOCAL-00013" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1749602120297</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1749602120297</updated>
-    </task>
-    <task id="LOCAL-00014" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1750120442254</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1750120442254</updated>
-    </task>
-    <task id="LOCAL-00015" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1752021524942</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1752021524942</updated>
-    </task>
-    <task id="LOCAL-00016" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1752181952688</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1752181952688</updated>
-    </task>
-    <task id="LOCAL-00017" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1753380712738</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1753380712738</updated>
-    </task>
-    <task id="LOCAL-00018" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1753380716699</created>
-      <option name="number" value="00018" />
-      <option name="presentableId" value="LOCAL-00018" />
-      <option name="project" value="LOCAL" />
-      <updated>1753380716699</updated>
-    </task>
-    <task id="LOCAL-00019" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1754923030348</created>
-      <option name="number" value="00019" />
-      <option name="presentableId" value="LOCAL-00019" />
-      <option name="project" value="LOCAL" />
-      <updated>1754923030348</updated>
-    </task>
-    <task id="LOCAL-00020" summary="lets go">
-      <option name="closed" value="true" />
-      <created>1754923037033</created>
-      <option name="number" value="00020" />
-      <option name="presentableId" value="LOCAL-00020" />
-      <option name="project" value="LOCAL" />
-      <updated>1754923037033</updated>
-    </task>
-    <option name="localTasksCounter" value="21" />
+    <option name="localTasksCounter" value="13" />
     <servers />
-  </component>
-  <component name="UnknownFeatures">
-    <option featureType="com.intellij.fileTypeFactory" implementationName="*.in" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -272,22 +200,8 @@
     <MESSAGE value="bro i did it" />
     <MESSAGE value="working on tracking" />
     <MESSAGE value="done tracking!" />
-    <MESSAGE value="ben" />
     <MESSAGE value="lets go" />
-    <option name="LAST_COMMIT_MESSAGE" value="lets go" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <breakpoint enabled="true" type="java-exception">
-          <properties class="java.lang.StringIndexOutOfBoundsException" package="java.lang" />
-          <option name="timeStamp" value="2" />
-        </breakpoint>
-        <breakpoint enabled="true" type="java-exception">
-          <properties class="java.lang.IllegalArgumentException" package="java.lang" />
-          <option name="timeStamp" value="6" />
-        </breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+    <MESSAGE value="ben" />
+    <option name="LAST_COMMIT_MESSAGE" value="ben" />
   </component>
 </project>
