@@ -3,8 +3,12 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        int a = 1/2;
+        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+        StringTokenizer t = new StringTokenizer(reader.readLine());
+        int n = Integer.parseInt(t.nextToken());
+        int m = Integer.parseInt(t.nextToken());
+        int q = Integer.parseInt(t.nextToken());
 
-        System.out.println(a);
+
     }
 }
