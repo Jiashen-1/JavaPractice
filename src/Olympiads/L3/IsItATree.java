@@ -2,18 +2,13 @@ package Olympiads.L3;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.Map;
 import java.util.StringTokenizer;
 
-public class ItItATree {
+public class IsItATree {
     public static void main(String[] args) throws Exception {
         BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        Map<Integer, Integer> tree = new HashMap<>();
-        ArrayList<Integer> nodes = new ArrayList<>();
+        int[] tree_data = new int[4];
         int edge_count = 0;
-        boolean is = true;
 
         for (int i = 0; i < 4; i++) {
             StringTokenizer data = new StringTokenizer(reader.readLine());
@@ -23,15 +18,20 @@ public class ItItATree {
 
                 if (val == 1) {
                     edge_count++;
-
+                    tree_data[i]++;
+                    tree_data[j]++;
                 }
             }
-
-            if (!is) break;
         }
 
         edge_count /= 2;
 
-        System.out.println(is ? "Yes" : "No");
+        System.out.println(
+                (edge_count == 3 &&
+                        tree_data[0] >= 1 &&
+                        tree_data[1] >= 1 &&
+                        tree_data[2] >= 1 &&
+                        tree_data[3] >= 1) ?
+                "Yes" : "No");
     }
 }
