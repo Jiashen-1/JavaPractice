@@ -27,14 +27,28 @@ public class VM7WC163SilverCanShahirevengetthere {
 
         HashSet<Integer> visited = new HashSet<>();
 
-        q.add(a);
-
+        q.add(a - 1);
+        int s = 0;
         while (!q.isEmpty()) {
             int next = q.poll();
-            if (next == b) {
+            if (next == b - 1) {
                 System.out.println("GO SHAHIR!");
-
+                s = 1;
+                break;
+            } else {
+                for (int i = 0; i < n; i++) {
+                    if (houses[next][i] == 1) {
+                        if (!visited.contains(i)) {
+                            visited.add(i);
+                            q.add(i);
+                        }
+                    }
+                }
             }
+        }
+
+        if (s == 0) {
+            System.out.println("NO SHAHIR!");
         }
     }
 }
