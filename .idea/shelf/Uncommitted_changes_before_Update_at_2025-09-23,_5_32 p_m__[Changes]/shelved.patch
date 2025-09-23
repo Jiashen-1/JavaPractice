@@ -1,0 +1,126 @@
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project version=\"4\">\n  <component name=\"AutoImportSettings\">\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\n  </component>\n  <component name=\"ChangeListManager\">\n    <list default=\"true\" id=\"24fc774e-1f84-45f6-88ce-69e5fbf58c2b\" name=\"Changes\" comment=\"ben\">\n      <change afterPath=\"$PROJECT_DIR$/src/Olympiads/L3/CCC25S3PrettyPens.java\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/.idea/workspace.xml\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/.idea/workspace.xml\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/Main.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/Main.java\" afterDir=\"false\" />\n    </list>\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\n  </component>\n  <component name=\"FileTemplateManagerImpl\">\n    <option name=\"RECENT_TEMPLATES\">\n      <list>\n        <option value=\"Class\" />\n      </list>\n    </option>\n  </component>\n  <component name=\"Git.Settings\">\n    <option name=\"RECENT_BRANCH_BY_REPOSITORY\">\n      <map>\n        <entry key=\"$PROJECT_DIR$\" value=\"main\" />\n      </map>\n    </option>\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\n  </component>\n  <component name=\"GitHubPullRequestSearchHistory\">{\n  &quot;lastFilter&quot;: {\n    &quot;state&quot;: &quot;OPEN&quot;,\n    &quot;assignee&quot;: &quot;JasonZ-1&quot;\n  }\n}</component>\n  <component name=\"GithubPullRequestsUISettings\">{\n  &quot;selectedUrlAndAccountId&quot;: {\n    &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,\n    &quot;accountId&quot;: &quot;6abbbe8c-5f6a-4c1e-a2ed-f9cd151a1c05&quot;\n  }\n}</component>\n  <component name=\"ProjectColorInfo\">{\n  &quot;customColor&quot;: &quot;&quot;,\n  &quot;associatedIndex&quot;: 5\n}</component>\n  <component name=\"ProjectId\" id=\"2wdTpW0xLt3JDvf00PGNvQFZHRC\" />\n  <component name=\"ProjectViewState\">\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\n    <option name=\"showLibraryContents\" value=\"true\" />\n  </component>\n  <component name=\"PropertiesComponent\"><![CDATA[{\n  \"keyToString\": {\n    \"Application.CCC25S1.executor\": \"Run\",\n    \"Application.CCC25S2CryptogramCrackingClub.executor\": \"Run\",\n    \"Application.CCC25S3PrettyPens.executor\": \"Run\",\n    \"Application.ItItATree.executor\": \"Run\",\n    \"Application.Main.executor\": \"Run\",\n    \"Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor\": \"Run\",\n    \"Application.USACO2024JanuaryBronzeP2Cannonball.executor\": \"Run\",\n    \"Application.maxCircularSum.executor\": \"Run\",\n    \"Application.maxRectSum.executor\": \"Run\",\n    \"Application.maxSubstring.executor\": \"Run\",\n    \"ModuleVcsDetector.initialDetectionPerformed\": \"true\",\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\n    \"RunOnceActivity.git.unshallow\": \"true\",\n    \"git-widget-placeholder\": \"aaden\",\n    \"ignore.virus.scanning.warn.message\": \"true\",\n    \"kotlin-language-version-configured\": \"true\",\n    \"last_opened_file_path\": \"C:/Users/jians/Documents/Scripting/Java_Practice\",\n    \"project.structure.last.edited\": \"Project\",\n    \"project.structure.proportion\": \"0.0\",\n    \"project.structure.side.proportion\": \"0.0\",\n    \"settings.editor.selected.configurable\": \"settings.sync\"\n  }\n}]]></component>\n  <component name=\"RecentsManager\">\n    <key name=\"ExtractSuperBase.RECENT_KEYS\">\n      <recent name=\"\" />\n    </key>\n  </component>\n  <component name=\"TaskManager\">\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\n      <changelist id=\"24fc774e-1f84-45f6-88ce-69e5fbf58c2b\" name=\"Changes\" comment=\"\" />\n      <created>1746370634577</created>\n      <option name=\"number\" value=\"Default\" />\n      <option name=\"presentableId\" value=\"Default\" />\n      <updated>1746370634577</updated>\n    </task>\n    <task id=\"LOCAL-00001\" summary=\"bro\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1746645190753</created>\n      <option name=\"number\" value=\"00001\" />\n      <option name=\"presentableId\" value=\"LOCAL-00001\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1746645190753</updated>\n    </task>\n    <task id=\"LOCAL-00002\" summary=\"bro\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1747070434955</created>\n      <option name=\"number\" value=\"00002\" />\n      <option name=\"presentableId\" value=\"LOCAL-00002\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1747070434957</updated>\n    </task>\n    <task id=\"LOCAL-00003\" summary=\"bro\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1747070442702</created>\n      <option name=\"number\" value=\"00003\" />\n      <option name=\"presentableId\" value=\"LOCAL-00003\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1747070442702</updated>\n    </task>\n    <task id=\"LOCAL-00004\" summary=\"bro i did it\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1747788569624</created>\n      <option name=\"number\" value=\"00004\" />\n      <option name=\"presentableId\" value=\"LOCAL-00004\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1747788569624</updated>\n    </task>\n    <task id=\"LOCAL-00005\" summary=\"bro i did it\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1747951720879</created>\n      <option name=\"number\" value=\"00005\" />\n      <option name=\"presentableId\" value=\"LOCAL-00005\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1747951720879</updated>\n    </task>\n    <task id=\"LOCAL-00006\" summary=\"working on tracking\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1748201383840</created>\n      <option name=\"number\" value=\"00006\" />\n      <option name=\"presentableId\" value=\"LOCAL-00006\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1748201383840</updated>\n    </task>\n    <task id=\"LOCAL-00007\" summary=\"done tracking!\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1748305484592</created>\n      <option name=\"number\" value=\"00007\" />\n      <option name=\"presentableId\" value=\"LOCAL-00007\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1748305484592</updated>\n    </task>\n    <task id=\"LOCAL-00008\" summary=\"ben\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1748393693312</created>\n      <option name=\"number\" value=\"00008\" />\n      <option name=\"presentableId\" value=\"LOCAL-00008\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1748393693313</updated>\n    </task>\n    <task id=\"LOCAL-00009\" summary=\"ben\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1748567914916</created>\n      <option name=\"number\" value=\"00009\" />\n      <option name=\"presentableId\" value=\"LOCAL-00009\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1748567914916</updated>\n    </task>\n    <task id=\"LOCAL-00010\" summary=\"lets go\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1748706302396</created>\n      <option name=\"number\" value=\"00010\" />\n      <option name=\"presentableId\" value=\"LOCAL-00010\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1748706302396</updated>\n    </task>\n    <task id=\"LOCAL-00011\" summary=\"ben\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1749148855879</created>\n      <option name=\"number\" value=\"00011\" />\n      <option name=\"presentableId\" value=\"LOCAL-00011\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1749148855879</updated>\n    </task>\n    <task id=\"LOCAL-00012\" summary=\"ben\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1755265760721</created>\n      <option name=\"number\" value=\"00012\" />\n      <option name=\"presentableId\" value=\"LOCAL-00012\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1755265760721</updated>\n    </task>\n    <task id=\"LOCAL-00013\" summary=\"ben\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1758038907351</created>\n      <option name=\"number\" value=\"00013\" />\n      <option name=\"presentableId\" value=\"LOCAL-00013\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1758038907351</updated>\n    </task>\n    <task id=\"LOCAL-00014\" summary=\"ben\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1758048316569</created>\n      <option name=\"number\" value=\"00014\" />\n      <option name=\"presentableId\" value=\"LOCAL-00014\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1758048316569</updated>\n    </task>\n    <task id=\"LOCAL-00015\" summary=\"ben\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1758136342107</created>\n      <option name=\"number\" value=\"00015\" />\n      <option name=\"presentableId\" value=\"LOCAL-00015\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1758136342107</updated>\n    </task>\n    <option name=\"localTasksCounter\" value=\"16\" />\n    <servers />\n  </component>\n  <component name=\"Vcs.Log.Tabs.Properties\">\n    <option name=\"TAB_STATES\">\n      <map>\n        <entry key=\"MAIN\">\n          <value>\n            <State />\n          </value>\n        </entry>\n      </map>\n    </option>\n  </component>\n  <component name=\"VcsManagerConfiguration\">\n    <MESSAGE value=\"bro\" />\n    <MESSAGE value=\"bro i did it\" />\n    <MESSAGE value=\"working on tracking\" />\n    <MESSAGE value=\"done tracking!\" />\n    <MESSAGE value=\"lets go\" />\n    <MESSAGE value=\"ben\" />\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"ben\" />\n  </component>\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision 26e9c27be07a0c3e28f90484893aeed253f5c774)
++++ b/.idea/workspace.xml	(date 1758577253125)
+@@ -5,9 +5,9 @@
+   </component>
+   <component name="ChangeListManager">
+     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
+-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC25S3PrettyPens.java" afterDir="false" />
++      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC24S1HatCircle.java" afterDir="false" />
++      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC24S2HeavyLightComposition.java" afterDir="false" />
+       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+@@ -52,6 +52,8 @@
+   </component>
+   <component name="PropertiesComponent"><![CDATA[{
+   "keyToString": {
++    "Application.CCC24S1HatCircle.executor": "Run",
++    "Application.CCC24S2HeavyLightComposition.executor": "Run",
+     "Application.CCC25S1.executor": "Run",
+     "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
+     "Application.CCC25S3PrettyPens.executor": "Run",
+@@ -65,7 +67,7 @@
+     "ModuleVcsDetector.initialDetectionPerformed": "true",
+     "RunOnceActivity.ShowReadmeOnStart": "true",
+     "RunOnceActivity.git.unshallow": "true",
+-    "git-widget-placeholder": "aaden",
++    "git-widget-placeholder": "main",
+     "ignore.virus.scanning.warn.message": "true",
+     "kotlin-language-version-configured": "true",
+     "last_opened_file_path": "C:/Users/jians/Documents/Scripting/Java_Practice",
+Index: src/Olympiads/L3/CCC24S2HeavyLightComposition.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/Olympiads/L3/CCC24S2HeavyLightComposition.java b/src/Olympiads/L3/CCC24S2HeavyLightComposition.java
+new file mode 100755
+--- /dev/null	(date 1758577652371)
++++ b/src/Olympiads/L3/CCC24S2HeavyLightComposition.java	(date 1758577652371)
+@@ -0,0 +1,39 @@
++package Olympiads.L3;
++
++import java.io.BufferedReader;
++import java.io.InputStreamReader;
++import java.util.StringTokenizer;
++
++public class CCC24S2HeavyLightComposition {
++    public static void main(String[] args) throws Exception {
++        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
++        StringTokenizer t1 = new StringTokenizer(reader.readLine());
++        int t = Integer.parseInt(t1.nextToken());
++        int n = Integer.parseInt(t1.nextToken());
++
++        for (int i = 0; i < t; i++) {
++            boolean nextHeavy = false;
++            String curr = reader.readLine();
++            boolean bad = false;
++            int[] letters = new int[26];
++
++            for (int j = 0; j < n; j++) {
++                letters[curr.charAt(j) - 'a']++;
++            }
++            if (letters[curr.charAt(0) - 'a'] == 1) {
++                nextHeavy = true;
++            }
++
++            for (int j = 1; j < n; j++) {
++                boolean heavy = letters[curr.charAt(j) - 'a'] > 1;
++                if ((nextHeavy && !heavy) || (!nextHeavy && heavy)) {
++                    bad = true;
++                    break;
++                }
++                nextHeavy = !nextHeavy;
++            }
++
++            System.out.println(bad ? "F" : "T");
++        }
++    }
++}
+Index: src/Olympiads/L3/CCC24S1HatCircle.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/Olympiads/L3/CCC24S1HatCircle.java b/src/Olympiads/L3/CCC24S1HatCircle.java
+new file mode 100755
+--- /dev/null	(date 1758576122557)
++++ b/src/Olympiads/L3/CCC24S1HatCircle.java	(date 1758576122557)
+@@ -0,0 +1,27 @@
++package Olympiads.L3;
++
++import java.io.BufferedReader;
++import java.io.InputStreamReader;
++
++public class CCC24S1HatCircle {
++    public static void main(String[] args) throws Exception {
++        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
++        int n = Integer.parseInt(reader.readLine());
++        int[] hats = new int[n + 1];
++
++        for (int i = 1; i <= n; i++) {
++            hats[i] = Integer.parseInt(reader.readLine());
++        }
++
++        int count = 0;
++
++        for (int i = 1; i <= n / 2; i++) {
++            int opposite = i + n / 2;
++            if (hats[opposite] == hats[i]) {
++                count += 2;
++            }
++        }
++
++        System.out.println(count);
++    }
++}
