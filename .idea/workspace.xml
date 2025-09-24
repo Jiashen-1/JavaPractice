@@ -5,126 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC10J5.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC24S1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC24S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/VM7WC163SilverCanShahirevengetthere.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/ArrayPractice/MissingInArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/ArrayPractice/MissingInArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/CCCPractice/CCC14S3TheGenevaConfection.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/CCCPractice/CCC14S3TheGenevaConfection.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/FindFirstandLastPositionofElementinSortedArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/FindFirstandLastPositionofElementinSortedArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/FindMinimuminRotatedSortedArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/FindMinimuminRotatedSortedArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/Node.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/Node.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/SearchInsertPosition.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/SearchInsertPosition.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/Searcha2DMatrix.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/Searcha2DMatrix.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/SearchinRotatedSortedArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/SearchinRotatedSortedArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/SearchinRotatedSortedArrayII.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/SearchinRotatedSortedArrayII.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/Sqrtx.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/Sqrtx.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/isBST.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/BinarySearch/isBST.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/KadanesAlgorithm/maxCircularSum.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/KadanesAlgorithm/maxCircularSum.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/KadanesAlgorithm/maxSubstring.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/KadanesAlgorithm/maxSubstring.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/canSplit.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/canSplit.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/equalSumSpan.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/equalSumSpan.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/findEquilibrium.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/findEquilibrium.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/findsum.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/findsum.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/maxOccurred.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/maxOccurred.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/maxRectSum.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/maxRectSum.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/productExceptSelf.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/PrefixSum/productExceptSelf.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/characterReplacement.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/characterReplacement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/countSubArrayProductLessThanK.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/countSubArrayProductLessThanK.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/longestUniqueSubstr.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/longestUniqueSubstr.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/maxSumWithK.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/maxSumWithK.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/minRemovals.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/minRemovals.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/numberOfSubarrays.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/numberOfSubarrays.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/search.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/search.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/substrCount.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/SlidingWindow/substrCount.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/TwoPointer/hasTripletSum.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/TwoPointer/hasTripletSum.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/TwoPointer/tripletFamily.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/GFG_DSA_Beginner/TwoPointer/tripletFamily.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/BacktoSchool24P1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/BacktoSchool24P1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S2CryptogramCrackingClub.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S2CryptogramCrackingClub.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S3PrettyPens.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S3PrettyPens.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCO17P1VeraandTrailBuilding.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCO17P1VeraandTrailBuilding.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/IsItATree.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/IsItATree.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/ItItATree.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/USACO2019FebruaryBronzeP2TheGreatRevegetation.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/USACO2019FebruaryBronzeP2TheGreatRevegetation.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/USACO2024JanuaryBronzeP2Cannonball.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/USACO2024JanuaryBronzeP2Cannonball.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/visit.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/visit.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/BalancedParenthesis.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/BalancedParenthesis.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/ImplementQueueWithStack.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/ImplementQueueWithStack.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/ReverseString.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/ReverseString.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/SoldierAndBananas.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/SoldierAndBananas.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/TheCelebrityProblem.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/TheCelebrityProblem.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/TwoStacksWithOne.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/StackPractice/TwoStacksWithOne.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/AdHocProblems/MilkingOrder.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/AdHocProblems/MilkingOrder.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/AdHocProblems/SleepyCowHerding.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/AdHocProblems/SleepyCowHerding.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/AdHocProblems/TamingTheHerd.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/AdHocProblems/TamingTheHerd.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomics.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomics.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomicsHard.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomicsHard.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CountingLiars$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CountingLiars$1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CountingLiars.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CountingLiars.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/Cow.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/Cow.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CowGymnastics.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CowGymnastics.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CowntactTracing.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/CowntactTracing.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/Cowy.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/Cowy.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/DaisyChains.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/DaisyChains.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/LoadBalancing.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/LoadBalancing.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/MaximumDistance.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/MaximumDistance.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/MilkPails.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/MilkPails.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/SleepingInClass.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/SleepingInClass.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/WhyDidTheCowCrossTheRoad2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/WhyDidTheCowCrossTheRoad2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/coord.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/coord.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/triad.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/triad.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/AirCownditioning2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/AirCownditioning2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/AppleDivision.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/AppleDivision.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/CreatingStringsI.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/CreatingStringsI.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/LivestockLineup.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/LivestockLineup.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/RequirementCheckerData.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/CompleteSearchWithRecursion/RequirementCheckerData.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/BucketBrigade.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/BucketBrigade.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/DoYouKnowYourABCs.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/DoYouKnowYourABCs.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/PromotionCounting.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/PromotionCounting.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Team.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Team.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Teleportation.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Teleportation.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Watermelon.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Watermelon.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/WeirdAlgorithm.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/WeirdAlgorithm.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/WordProcessor.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/WordProcessor.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/MilkFactorySolution1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/MilkFactorySolution1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/MilkFactorySolution2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/MilkFactorySolution2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/SwapitySwap.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/SwapitySwap.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/TheGreatRevegetation.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/TheGreatRevegetation.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/CowTipping.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/CowTipping.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/EvenMoreOddPhotos.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/EvenMoreOddPhotos.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/MadScientist.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/MadScientist.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/OutOfPlace.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/OutOfPlace.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/WatchingMooloo.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/WatchingMooloo.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroToSetsAndMaps/AssociativeArray.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroToSetsAndMaps/AssociativeArray.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroToSetsAndMaps/DontBeLast.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroToSetsAndMaps/DontBeLast.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroToSetsAndMaps/WhereAmI.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroToSetsAndMaps/WhereAmI.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroductionToSorting/BubbleSort.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroductionToSorting/BubbleSort.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroductionToSorting/DistinctNumbers.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroductionToSorting/DistinctNumbers.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroductionToSorting/Kayaking.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/IntroductionToSorting/Kayaking.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/BlockedBillboard.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/BlockedBillboard.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/BlockedBillboard2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/BlockedBillboard2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/FencePainting.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/FencePainting.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/SquarePasture.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/RectangleGeometry/SquarePasture.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/BlockGame.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/BlockGame.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/BovineShuffle.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/BovineShuffle.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/Censoring.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/Censoring.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/CircularBarn.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/CircularBarn.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MeasuringTraffic.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MeasuringTraffic.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MilkMeasurement$1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MilkMeasurement$1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MilkMeasurement.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MilkMeasurement.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MixingMilk.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MixingMilk.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MowingTheField.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/MowingTheField.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/ShellGame.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/ShellGame.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/SpeedingTicket.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/SpeedingTicket.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TeamTicTacToe.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TeamTicTacToe.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheBucketList.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheBucketList.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheCowSignal.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheCowSignal.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheLostCow.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheLostCow.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/entry.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/entry.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/VM7WC163SilverCanShahirevengetthere.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/VM7WC163SilverCanShahirevengetthere.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -152,12 +34,12 @@
     &quot;assignee&quot;: &quot;JasonZ-1&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/JasonZ-1/JavaPractice.git",
-    "accountId": "9e7faffe-b095-48ca-83d8-2e3792f93b8b"
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/JasonZ-1/JavaPractice.git&quot;,
+    &quot;accountId&quot;: &quot;6abbbe8c-5f6a-4c1e-a2ed-f9cd151a1c05&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
   &quot;associatedIndex&quot;: 5
@@ -167,37 +49,32 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.CCC10J5.executor": "Run",
-    "Application.CCC25S1.executor": "Run",
-    "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
-    "Application.CCC25S3PrettyPens.executor": "Run",
-    "Application.ItItATree.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor": "Run",
-    "Application.USACO2024JanuaryBronzeP2Cannonball.executor": "Run",
-    "Application.VM7WC163SilverCanShahirevengetthere.executor": "Run",
-    "Application.maxCircularSum.executor": "Run",
-    "Application.maxRectSum.executor": "Run",
-    "Application.maxSubstring.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/jians/Documents/Scripting/Java_Practice",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "configurable.group.tools"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.CCC25S1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC25S2CryptogramCrackingClub.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC25S3PrettyPens.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ItItATree.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.USACO2024JanuaryBronzeP2Cannonball.executor&quot;: &quot;Run&quot;,
+    &quot;Application.maxCircularSum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.maxRectSum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.maxSubstring.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/jians/Documents/Scripting/Java_Practice&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.sync&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="$PROJECT_DIR$/src/Olympiads/L3" />
-    </key>
     <key name="ExtractSuperBase.RECENT_KEYS">
       <recent name="" />
     </key>
