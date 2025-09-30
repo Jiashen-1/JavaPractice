@@ -1,0 +1,57 @@
+Index: src/Olympiads/L3/CCC25S3PrettyPens.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package Olympiads.L3;\r\n\r\nimport java.io.BufferedReader;\r\nimport java.io.InputStreamReader;\r\nimport java.util.*;\r\n\r\npublic class CCC25S3PrettyPens {\r\n\r\n    public static int[] first_and_second(TreeMap<Integer, Integer> map) {\r\n        int first = map.lastKey();\r\n        int lastVal = map.lastEntry().getValue();\r\n        map.remove(first);\r\n        int second = -1;\r\n        if (!map.isEmpty()) {\r\n            second = map.lastKey();\r\n        }\r\n\r\n        map.put(first, lastVal);\r\n        return new int[]{first, second};\r\n    }\r\n\r\n    public static void removeFrom(TreeMap<Integer, Integer> map, int num) {\r\n        if (map.containsKey(num)) {\r\n            map.replace(num, map.get(num) - 1);\r\n            if (map.get(num) - 1 == 0) {\r\n                map.remove(num);\r\n            }\r\n        }\r\n    }\r\n\r\n    public static void addTo(TreeMap<Integer, Integer> map, int num) {\r\n        if (num != -1) {\r\n            map.put(num, map.getOrDefault(num, 0) + 1);\r\n        }\r\n    }\r\n\r\n    public static void main(String[] args) throws Exception {\r\n        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));\r\n        StringTokenizer line1 = new StringTokenizer(reader.readLine());\r\n        int n = Integer.parseInt(line1.nextToken());\r\n        int m = Integer.parseInt(line1.nextToken());\r\n        int k = Integer.parseInt(line1.nextToken());\r\n        HashMap<Integer, TreeMap<Integer, Integer>> pens = new HashMap<>();\r\n        int[][] pen_data = new int[n][2];\r\n\r\n        for (int i = 0; i < n; i++) {\r\n            StringTokenizer t = new StringTokenizer(reader.readLine());\r\n            int c = Integer.parseInt(t.nextToken());\r\n            int p = Integer.parseInt(t.nextToken());\r\n\r\n            pen_data[i][1] = p;\r\n            pen_data[i][0] = c;\r\n\r\n            if (!pens.containsKey(c)) {\r\n                pens.put(c, new TreeMap<>());\r\n            }\r\n            addTo(pens.get(c), p);\r\n        }\r\n\r\n        TreeMap<Integer, Integer> maxValues = new TreeMap<>();\r\n        TreeMap<Integer, Integer> secondMax = new TreeMap<>();\r\n        secondMax.put(0, 1);\r\n        long max = 0;\r\n\r\n        //get max\r\n        for (int i : pens.keySet()) {\r\n            int[] first_second = first_and_second(pens.get(i));\r\n            addTo(maxValues, first_second[0]);\r\n            addTo(secondMax, first_second[1]);\r\n            max += first_second[0];\r\n        }\r\n\r\n        for (int i = 0; i < k + 1; i++) {\r\n            int min_of_max = maxValues.firstKey();\r\n            int max_of_min = secondMax.lastKey();\r\n            long new_max = Math.max(max, max - min_of_max + max_of_min);\r\n            System.out.println(new_max);\r\n            if (i != k) {\r\n\r\n                //get next change\r\n                StringTokenizer change = new StringTokenizer(reader.readLine());\r\n                int a = Integer.parseInt(change.nextToken());\r\n                int b = Integer.parseInt(change.nextToken()) - 1;\r\n                int c = Integer.parseInt(change.nextToken());\r\n\r\n                if (a == 1) {\r\n                    // bth pen to colour c\r\n                    max -= pens.get(pen_data[b][0]).lastKey();\r\n                    max -= pens.get(c).lastKey();\r\n                    int[] b_f_s = first_and_second(pens.get(pen_data[b][0]));\r\n                    int[] c_f_s = first_and_second(pens.get(c));\r\n                    removeFrom(maxValues, b_f_s[0]);\r\n                    removeFrom(secondMax, b_f_s[1]);\r\n                    removeFrom(maxValues, c_f_s[0]);\r\n                    removeFrom(secondMax, c_f_s[1]);\r\n\r\n                    removeFrom(pens.get(pen_data[b][0]), pen_data[b][1]);\r\n                    addTo(pens.get(c), pen_data[b][1]);\r\n\r\n                    b_f_s = first_and_second(pens.get(pen_data[b][0]));\r\n                    c_f_s = first_and_second(pens.get(c));\r\n\r\n                    addTo(maxValues, b_f_s[0]);\r\n                    addTo(secondMax, b_f_s[1]);\r\n                    addTo(maxValues, c_f_s[0]);\r\n                    addTo(secondMax, c_f_s[1]);\r\n                    max += b_f_s[0] + c_f_s[0];\r\n\r\n                    pen_data[b][0] = c;\r\n                } else {\r\n                    max -= pens.get(pen_data[b][0]).lastKey();\r\n                    int[] b_f_s = first_and_second(pens.get(pen_data[b][0]));\r\n                    removeFrom(maxValues, b_f_s[0]);\r\n                    removeFrom(secondMax, b_f_s[1]);\r\n                    removeFrom(pens.get(pen_data[b][0]), pen_data[b][1]);\r\n                    addTo(pens.get(pen_data[b][0]), c);\r\n                    b_f_s = first_and_second(pens.get(pen_data[b][0]));\r\n                    addTo(maxValues, b_f_s[0]);\r\n                    addTo(secondMax, b_f_s[1]);\r\n                    max += b_f_s[0];\r\n                    pen_data[b][1] = c;\r\n                }\r\n            }\r\n        }\r\n    }\r\n}
+===================================================================
+diff --git a/src/Olympiads/L3/CCC25S3PrettyPens.java b/src/Olympiads/L3/CCC25S3PrettyPens.java
+--- a/src/Olympiads/L3/CCC25S3PrettyPens.java	(revision 352f4d33716979f5a6d4a0871e91a43c3bb934be)
++++ b/src/Olympiads/L3/CCC25S3PrettyPens.java	(date 1758648218507)
+@@ -7,23 +7,25 @@
+ public class CCC25S3PrettyPens {
+ 
+     public static int[] first_and_second(TreeMap<Integer, Integer> map) {
+-        int first = map.lastKey();
+-        int lastVal = map.lastEntry().getValue();
+-        map.remove(first);
++        Iterator<Integer> num = map.descendingKeySet().iterator();
++        int first = num.next();
+         int second = -1;
+-        if (!map.isEmpty()) {
++
++        if (map.get(map.lastKey()) >= 2) {
+             second = map.lastKey();
++        } else if (num.hasNext()) {
++            second = num.next();
+         }
+ 
+-        map.put(first, lastVal);
+         return new int[]{first, second};
+     }
+ 
+     public static void removeFrom(TreeMap<Integer, Integer> map, int num) {
+         if (map.containsKey(num)) {
+-            map.replace(num, map.get(num) - 1);
+             if (map.get(num) - 1 == 0) {
+                 map.remove(num);
++            } else {
++                map.replace(num, map.get(num) - 1);
+             }
+         }
+     }
+@@ -59,7 +61,6 @@
+ 
+         TreeMap<Integer, Integer> maxValues = new TreeMap<>();
+         TreeMap<Integer, Integer> secondMax = new TreeMap<>();
+-        secondMax.put(0, 1);
+         long max = 0;
+ 
+         //get max
+@@ -72,7 +73,7 @@
+ 
+         for (int i = 0; i < k + 1; i++) {
+             int min_of_max = maxValues.firstKey();
+-            int max_of_min = secondMax.lastKey();
++            int max_of_min = secondMax.isEmpty() ? 0 : secondMax.lastKey();
+             long new_max = Math.max(max, max - min_of_max + max_of_min);
+             System.out.println(new_max);
+             if (i != k) {
