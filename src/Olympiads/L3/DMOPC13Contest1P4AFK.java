@@ -6,8 +6,6 @@ import java.util.ArrayDeque;
 import java.util.Queue;
 import java.util.StringTokenizer;
 
-record Pair(int a, int b) {}
-
 public class DMOPC13Contest1P4AFK {
     static int[][] nextPositions = {
             {1, 0},

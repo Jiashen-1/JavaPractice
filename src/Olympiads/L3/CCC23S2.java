@@ -15,18 +15,41 @@ public class CCC23S2 {
         }
 
         StringBuilder builder = new StringBuilder();
+        int[] prevOdd = new int[n];
+        int[] prevEven = ints.clone();
 
         for (int length = 1; length < n + 1; length++) {
             int min = Integer.MAX_VALUE;
 
-            for (int i = 0; i < n - length + 1; i++) {
-                int s = 0;
-                int end = length % 2 == 0 ? i + length / 2 : i + length / 2 + 1;
-                for (int j = i; j < end; j++) {
-                    int diff = Math.abs(ints[j] - ints[i + length - 1 - (j - i)]);
-                    s += diff;
+            if (length == 2) {
+                for (int i = 0; i < n - 1; i++) {
+                    int num = Math.abs(ints[i] - ints[i + 1]);
+                    min = Math.min(min, num);
+                    prevEven[i] = num;
                 }
-                min = Math.min(s, min);
+            } else if (length == 1) {
+                min = 0;
+            } else {
+                int right = length - 1;
+                int left = 0;
+
+                if (length % 2 == 1) {
+                    while (right < n) {
+                        int sum = Math.abs(ints[left] - ints[right]) + prevOdd[left + 1];
+                        min = Math.min(sum, min);
+                        prevOdd[left] = sum;
+                        right++;
+                        left++;
+                    }
+                } else {
+                    while (right < n) {
+                        int sum = Math.abs(ints[left] - ints[right]) + prevEven[left + 1];
+                        min = Math.min(sum, min);
+                        prevEven[left] = sum;
+                        right++;
+                        left++;
+                    }
+                }
             }
 
             builder.append(" ").append(min);
