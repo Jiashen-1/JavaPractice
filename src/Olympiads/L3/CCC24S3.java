@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.StringTokenizer;
 
 record Triplet(int a, int b, int c) {}
-record Pair(int a, int b) {}
+//record Pair(int a, int b) {}
 
 public class CCC24S3 {
     public static void main(String[] args) throws Exception {
