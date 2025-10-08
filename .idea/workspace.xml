@@ -5,8 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC22S1.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC22S2.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC23S3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DWITE09R15RunningInCircles.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-09-30,_4_43 p_m__[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-09-30__4_43p_m___Changes_.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,10 +63,12 @@
     "Application.CCC22S2.executor": "Run",
     "Application.CCC23S1.executor": "Run",
     "Application.CCC23S2.executor": "Run",
+    "Application.CCC23S3.executor": "Run",
     "Application.CCC25S1.executor": "Run",
     "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
     "Application.CCC25S3PrettyPens.executor": "Run",
     "Application.CatchTheCat.executor": "Run",
+    "Application.DWITE09R15RunningInCircles.executor": "Run",
     "Application.GraphContest3P1TravellingSalesmen.executor": "Run",
     "Application.ItItATree.executor": "Run",
     "Application.Main.executor": "Run",
@@ -310,7 +315,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759783688738</updated>
     </task>
-    <option name="localTasksCounter" value="27" />
+    <task id="LOCAL-00027" summary="ben">
+      <option name="closed" value="true" />
+      <created>1759783693186</created>
+      <option name="number" value="00027" />
+      <option name="presentableId" value="LOCAL-00027" />
+      <option name="project" value="LOCAL" />
+      <updated>1759783693186</updated>
+    </task>
+    <option name="localTasksCounter" value="28" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
