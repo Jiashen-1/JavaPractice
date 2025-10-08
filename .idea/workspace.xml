@@ -5,10 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC23S3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DWITE09R15RunningInCircles.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-09-30,_4_43 p_m__[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-09-30__4_43p_m___Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC07S3.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -30,6 +27,7 @@
       </map>
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="UPDATE_TYPE" value="REBASE" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -52,45 +50,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.CCC03S3.executor": "Run",
-    "Application.CCC09S3.executor": "Run",
-    "Application.CCC10J5.executor": "Run",
-    "Application.CCC13S4.executor": "Run",
-    "Application.CCC20S2.executor": "Run",
-    "Application.CCC22S1.executor": "Run",
-    "Application.CCC22S2.executor": "Run",
-    "Application.CCC23S1.executor": "Run",
-    "Application.CCC23S2.executor": "Run",
-    "Application.CCC23S3.executor": "Run",
-    "Application.CCC25S1.executor": "Run",
-    "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
-    "Application.CCC25S3PrettyPens.executor": "Run",
-    "Application.CatchTheCat.executor": "Run",
-    "Application.DWITE09R15RunningInCircles.executor": "Run",
-    "Application.GraphContest3P1TravellingSalesmen.executor": "Run",
-    "Application.ItItATree.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor": "Run",
-    "Application.USACO2024JanuaryBronzeP2Cannonball.executor": "Run",
-    "Application.VM7WC163SilverCanShahirevengetthere.executor": "Run",
-    "Application.maxCircularSum.executor": "Run",
-    "Application.maxRectSum.executor": "Run",
-    "Application.maxSubstring.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/jians/Documents/Scripting/Java_Practice",
-    "project.structure.last.edited": "Project",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "configurable.group.tools"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.CCC03S3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC09S3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC10J5.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC13S4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC20S2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC22S1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC22S2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC23S1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC23S2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC23S3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC25S1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC25S2CryptogramCrackingClub.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC25S3PrettyPens.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CatchTheCat.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DWITE09R15RunningInCircles.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GraphContest3P1TravellingSalesmen.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ItItATree.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor&quot;: &quot;Run&quot;,
+    &quot;Application.USACO2024JanuaryBronzeP2Cannonball.executor&quot;: &quot;Run&quot;,
+    &quot;Application.VM7WC163SilverCanShahirevengetthere.executor&quot;: &quot;Run&quot;,
+    &quot;Application.maxCircularSum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.maxRectSum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.maxSubstring.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/jians/Documents/Scripting/Java_Practice&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.tools&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/Olympiads/L3" />
