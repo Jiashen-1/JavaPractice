@@ -15,20 +15,10 @@ public class CCC23S3 {
         int C = Integer.parseInt(t.nextToken());
 
         char[][] grid = new char[N][M];
+        int rowsP = 0;
+        int columnsP = 0;
 
-        for (int i = 0; i < N; i++) {
-            for (int j = 0; j < M; j++) {
-                if (j < C || i < R) {
-                    grid[i][j] = 'a';
-                } else {
-                    grid[i][j] = 'b';
-                }
-            }
-        }
-
-        for (int i = 0; i < N; i++) {
-            
-        }
+        
 
         System.out.println(Arrays.deepToString(grid));
     }

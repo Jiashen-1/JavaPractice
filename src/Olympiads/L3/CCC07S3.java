@@ -7,9 +7,8 @@ import java.util.StringTokenizer;
 public class CCC07S3 {
     static int[] heeloworld;
 
-    public int calc(int p1, int p2) {
+    static int calc(int p1, int p2) {
         boolean cycle = false;
-        int a = -1;
         boolean[] visited = new boolean[10000];
         int[] distances = new int[10000];
         visited[p1] = true;
@@ -18,22 +17,23 @@ public class CCC07S3 {
         while (heeloworld[n] != 0) {
             int next = heeloworld[n];
 
-            if (next == p1) {
+            if (!visited[next]) {
+                visited[next] = true;
+                distances[next] = distances[n] + 1;
+                n = next;
+            } else {
                 cycle = true;
-                a = distances[n];
                 break;
             }
-
-            distances[next] = distances[n] + 1;
-            n = next;
         }
 
         if (cycle) {
-            if (heeloworld[p2] != 0) {
-                return a;
+            if (distances[p2] != 0) {
+                return distances[p2] - 1;
             }
-
         }
+
+        return -1;
     }
 
     public static void main(String[] args) throws Exception {
@@ -53,7 +53,15 @@ public class CCC07S3 {
         int b = Integer.parseInt(t.nextToken());
 
         while (a != 0 && b != 0) {
-
+            int result = calc(a, b);
+            if (result == -1) {
+                System.out.println("No");
+            } else {
+                System.out.println("Yes " + result);
+            }
+            t = new StringTokenizer(reader.readLine());
+            a = Integer.parseInt(t.nextToken());
+            b = Integer.parseInt(t.nextToken());
         }
     }
 }
