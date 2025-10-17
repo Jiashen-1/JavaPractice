@@ -5,24 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/BobsPortalTravel.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC08S3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC21S1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC21S2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC17Contest2P3BadBunnies.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_8_2025_8_29_AM__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-10-01,_5_00 p_m__[Changes]/CCC24S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-10-01,_5_00 p_m__[Changes]/Pair.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-10-01,_5_00 p_m__[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-10-01__5_00p_m___Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC22S3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/SwapitySwapitySwap.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC20S2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC20S2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC23S3.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC23S3.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Pair.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Pair.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC07S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC07S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC20S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC20S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC23S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC23S3.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -79,6 +64,7 @@
     "Application.CCC21S2.executor": "Run",
     "Application.CCC22S1.executor": "Run",
     "Application.CCC22S2.executor": "Run",
+    "Application.CCC22S3.executor": "Run",
     "Application.CCC23S1.executor": "Run",
     "Application.CCC23S2.executor": "Run",
     "Application.CCC23S3.executor": "Run",
@@ -92,6 +78,7 @@
     "Application.GraphContest3P1TravellingSalesmen.executor": "Run",
     "Application.ItItATree.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.SwapitySwapitySwap.executor": "Run",
     "Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor": "Run",
     "Application.USACO2024JanuaryBronzeP2Cannonball.executor": "Run",
     "Application.VM7WC163SilverCanShahirevengetthere.executor": "Run",
@@ -343,7 +330,23 @@
       <option name="project" value="LOCAL" />
       <updated>1759783693186</updated>
     </task>
-    <option name="localTasksCounter" value="28" />
+    <task id="LOCAL-00028" summary="ben">
+      <option name="closed" value="true" />
+      <created>1760563941071</created>
+      <option name="number" value="00028" />
+      <option name="presentableId" value="LOCAL-00028" />
+      <option name="project" value="LOCAL" />
+      <updated>1760563941071</updated>
+    </task>
+    <task id="LOCAL-00029" summary="ben">
+      <option name="closed" value="true" />
+      <created>1760563944817</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1760563944817</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -365,16 +368,5 @@
     <MESSAGE value="lets go" />
     <MESSAGE value="ben" />
     <option name="LAST_COMMIT_MESSAGE" value="ben" />
-  </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.java</url>
-          <line>64</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
   </component>
 </project>
