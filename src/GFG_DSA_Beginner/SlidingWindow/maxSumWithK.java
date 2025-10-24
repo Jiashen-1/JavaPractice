@@ -12,7 +12,7 @@ public class maxSumWithK {
         System.out.println(maxSumWithK(new long[]{-5, -4}, 2, 2));
     }
 
-    public static long maxSumWithK(long a[], long n, long k) {
+    public static long maxSumWithK(long[] a, long n, long k) {
         long sum = 0;
         long prev = 0;
         int end_prev = -1;

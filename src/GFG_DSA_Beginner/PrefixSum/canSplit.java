@@ -8,7 +8,7 @@ elements), such that the sum of the two subarrays are equal. If it is not possib
 import java.util.Arrays;
 
 public class canSplit {
-    public boolean canSplit(int arr[]) {
+    public boolean canSplit(int[] arr) {
         // code here
         int sum = Arrays.stream(arr).sum();
         int presum = 0;

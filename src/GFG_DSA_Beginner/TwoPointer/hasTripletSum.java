@@ -6,7 +6,7 @@ import java.util.Arrays;
 // Return true if such a triplet exists, otherwise, return false.
 
 public class hasTripletSum {
-    public static boolean hasTripletSum(int arr[], int target) {
+    public static boolean hasTripletSum(int[] arr, int target) {
         // code Here
         Arrays.sort(arr);
         for (int i = 0; i < arr.length; i++) {

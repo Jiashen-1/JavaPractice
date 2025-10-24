@@ -9,7 +9,7 @@ import java.util.HashSet;
 import java.util.Set;
 
 public class findsum {
-    static boolean findsum(int arr[]) {
+    static boolean findsum(int[] arr) {
         Set<Integer> sums = new HashSet<>();
         int sum = 0;
 

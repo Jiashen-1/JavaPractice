@@ -17,8 +17,7 @@ class triad {
 
     @Override
     public boolean equals(Object obj) {
-        if (obj instanceof triad) {
-            triad trad = (triad) obj;
+        if (obj instanceof triad trad) {
             return this.one.equals(trad.one) && this.two.equals(trad.two) && this.three.equals(trad.three);
         }
         return false;

@@ -49,7 +49,7 @@ public class TheGreatRevegetation {
             total.append(result[i]);
         }
 
-        writer.println(total.toString());
+        writer.println(total);
         writer.close();
     }
 }

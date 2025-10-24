@@ -7,8 +7,6 @@ import java.util.HashSet;
 import java.util.Queue;
 import java.util.StringTokenizer;
 
-record Pair(int a, int b) {}
-
 public class DMOPC14Contest1P5SurpriseTeleport {
     static BufferedReader r = new BufferedReader(new InputStreamReader(System.in));
     static int read() throws Exception {

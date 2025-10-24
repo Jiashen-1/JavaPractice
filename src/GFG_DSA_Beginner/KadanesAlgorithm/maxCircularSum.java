@@ -17,7 +17,7 @@ public class maxCircularSum {
         );
     }
 
-    public static int maxCircularSum(int arr[]) {
+    public static int maxCircularSum(int[] arr) {
         // code here
         int max = Integer.MIN_VALUE;
         int min = Integer.MAX_VALUE;

@@ -20,7 +20,7 @@ public class Censoring {
         }
 
         PrintWriter writer = new PrintWriter("censor.out");
-        writer.println(a.toString());
+        writer.println(a);
         writer.close();
     }
 }

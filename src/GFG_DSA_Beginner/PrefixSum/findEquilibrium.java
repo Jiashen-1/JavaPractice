@@ -10,7 +10,7 @@ the same as the sum of elements after it. Return -1 if no such point exists.
 import java.util.Arrays;
 
 public class findEquilibrium {
-    public static int findEquilibrium(int arr[]) {
+    public static int findEquilibrium(int[] arr) {
         // code here
         int sum = Arrays.stream(arr).sum();
         int prefixsum = 0;

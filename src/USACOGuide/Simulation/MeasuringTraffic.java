@@ -68,9 +68,9 @@ public class MeasuringTraffic {
 }
 
 class entry {
-    private String t;
-    private int a;
-    private int b;
+    private final String t;
+    private final int a;
+    private final int b;
 
     public entry(String t, int a, int b) {
         this.t = t;

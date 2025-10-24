@@ -53,7 +53,6 @@ public class OutOfPlace {
 
         writer.println(count);
         writer.close();
-        return;
     }
 
     static BufferedReader reader;

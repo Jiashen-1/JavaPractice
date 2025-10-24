@@ -10,7 +10,7 @@ public class countSubArrayProductLessThanK {
         System.out.println(countSubArrayProductLessThanK(new long[]{1, 2, 3, 4}, 4, 10));
     }
 
-    public static long countSubArrayProductLessThanK(long arr[], int n, long k) {
+    public static long countSubArrayProductLessThanK(long[] arr, int n, long k) {
         int left = -1;
         long count = 0;
         long product = 1;

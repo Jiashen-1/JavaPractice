@@ -22,7 +22,7 @@ public class TheCowSignal {
                 String amongUs = String.valueOf(nextOne.charAt(j)).repeat(k);
                 finalised.append(amongUs);
             }
-            a.append((finalised.toString() + "\n").repeat(k));
+            a.append((finalised + "\n").repeat(k));
         }
         System.out.println(a.toString().strip());
         asd.println(a.toString().strip());

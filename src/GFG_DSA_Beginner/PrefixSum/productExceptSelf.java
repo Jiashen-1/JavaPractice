@@ -9,7 +9,7 @@ Note: Each element is res[] lies inside the 32-bit integer range.
 import java.util.Arrays;
 
 public class productExceptSelf {
-    public static int[] productExceptSelf(int arr[]) {
+    public static int[] productExceptSelf(int[] arr) {
         // code here
         int[] res = new int[arr.length];
         long product = 1;

@@ -2,7 +2,7 @@ package Olympiads.L3;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
-import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.StringTokenizer;
 
 public class SwapitySwapitySwap {
@@ -21,32 +21,55 @@ public class SwapitySwapitySwap {
             flips[i][1] = b - 1;
         }
 
-        int[] nums = new int[n];
+        int[][] lift = new int[n][61];
 
         for (int i = 0; i < n; i++) {
             int position = i;
 
-            int repeat = 0;
-            ArrayList<Integer> d = new ArrayList<>();
-            d.add(i);
-            do {
-                for (int j = 0; j < m; j++) {
-                    int start = flips[j][0];
-                    int end = flips[j][1];
+            for (int j = 0; j < m; j++) {
+                int start = flips[j][0];
+                int end = flips[j][1];
 
-                    if (position >= start && position <= end) {
-                        position = end - (position - start);
-                        d.add(position);
-                    }
+                if (position >= start && position <= end) {
+                    position = end - (position - start);
                 }
-                repeat++;
-            } while (position != i);
+            }
 
-            //System.out.println(repeat);
-            int msLeft = k % repeat;
-            nums[d.get(msLeft != 0 ? msLeft * m - 1 : 0)] = i;
+            lift[i][0] = position;
         }
 
-        for(int i : nums) System.out.println(i + 1);
+        for (int i = 1; i < 61; i++) {
+            for (int j = 0; j < n; j++) {
+                lift[j][i] = lift[lift[j][i - 1]][i - 1];
+            }
+        }
+
+        int[] finals = new int[n];
+        Arrays.fill(finals, -1);
+
+        for (int i = 0; i < n; i++) {
+            int r = k;
+            int next = i;
+
+            while (r != 0) {
+                int jumps = 0;
+
+                for (int j = 0; j < 61; j++) {
+                    if ((1 << j) > r) {
+                        jumps = j - 1;
+                        break;
+                    }
+                }
+
+                next = lift[next][jumps];
+                r -= (1 << jumps);
+            }
+
+            finals[next] = i;
+        }
+
+        for (int i = 0; i < n; i++) {
+            System.out.println(finals[i] == -1 ? i + 1 : finals[i] + 1);
+        }
     }
 }

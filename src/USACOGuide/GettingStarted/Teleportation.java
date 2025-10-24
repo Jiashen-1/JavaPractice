@@ -3,7 +3,7 @@ import java.io.*;
 import java.util.*;
 
 public class Teleportation {
-    public static void main(String[] args) throws FileNotFoundException, IOException {
+    public static void main(String[] args) throws IOException {
         //
         BufferedReader reader = new BufferedReader(new FileReader("teleport.in"));
         PrintWriter pw = new PrintWriter("teleport.out");

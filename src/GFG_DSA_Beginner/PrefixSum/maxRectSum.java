@@ -31,7 +31,7 @@ public class maxRectSum {
         return max;
     }
 
-    public static int maxRectSum(int mat[][]) {
+    public static int maxRectSum(int[][] mat) {
         // code here
         int max = Integer.MIN_VALUE;
         int[] sum = new int[mat.length];
