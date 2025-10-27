@@ -5,47 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC05S4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC20S1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/FindAllCycles.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/FloodFillBasement.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Moo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/TSOCContest1_4AlexandAnimalRights.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/TripPlanning.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/TripletSum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC19S1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC19S2.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC22S3.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC22S3.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Pair.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Pair.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/SwapitySwapitySwap.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/SwapitySwapitySwap.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomicsHard.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/BovineGenomicsHard.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/triad.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/BasicCompleteSearch/triad.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Teleportation.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GettingStarted/Teleportation.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/TheGreatRevegetation.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Graphs/TheGreatRevegetation.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/OutOfPlace.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/GreedyAlgorithms/OutOfPlace.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/Censoring.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/Censoring.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheCowSignal.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/TheCowSignal.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/entry.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/USACOGuide/Simulation/entry.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/KadanesAlgorithm/maxCircularSum.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/KadanesAlgorithm/maxCircularSum.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/canSplit.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/canSplit.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/findEquilibrium.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/findEquilibrium.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/findsum.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/findsum.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/maxRectSum.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/maxRectSum.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/productExceptSelf.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/PrefixSum/productExceptSelf.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/countSubArrayProductLessThanK.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/countSubArrayProductLessThanK.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/maxSumWithK.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/SlidingWindow/maxSumWithK.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/GFG_DSA_Beginner/TwoPointer/hasTripletSum.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GFG_DSA_Beginner/TwoPointer/hasTripletSum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/TripletSum.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/TripletSum.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC22S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC22S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/SwapitySwapitySwap.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/SwapitySwapitySwap.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/BasicCompleteSearch/BovineGenomicsHard.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/BasicCompleteSearch/BovineGenomicsHard.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/GettingStarted/Teleportation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/GettingStarted/Teleportation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Graphs/TheGreatRevegetation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Graphs/TheGreatRevegetation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/GreedyAlgorithms/OutOfPlace.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/GreedyAlgorithms/OutOfPlace.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Simulation/Censoring.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/Censoring.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Simulation/MeasuringTraffic.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/MeasuringTraffic.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/USACOGuide/Simulation/TheCowSignal.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/USACOGuide/Simulation/TheCowSignal.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -98,6 +62,8 @@
     "Application.CCC09S3.executor": "Run",
     "Application.CCC10J5.executor": "Run",
     "Application.CCC13S4.executor": "Run",
+    "Application.CCC19S1.executor": "Run",
+    "Application.CCC19S2.executor": "Run",
     "Application.CCC20S1.executor": "Run",
     "Application.CCC20S2.executor": "Run",
     "Application.CCC21S1.executor": "Run",
@@ -402,7 +368,23 @@
       <option name="project" value="LOCAL" />
       <updated>1760664636016</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="ben">
+      <option name="closed" value="true" />
+      <created>1761266027690</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1761266027690</updated>
+    </task>
+    <task id="LOCAL-00032" summary="ben">
+      <option name="closed" value="true" />
+      <created>1761266032467</created>
+      <option name="number" value="00032" />
+      <option name="presentableId" value="LOCAL-00032" />
+      <option name="project" value="LOCAL" />
+      <updated>1761266032467</updated>
+    </task>
+    <option name="localTasksCounter" value="33" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
