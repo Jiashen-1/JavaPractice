@@ -2,6 +2,7 @@ package Olympiads.L3;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
+import java.util.Arrays;
 import java.util.StringTokenizer;
 
 public class CCC22S3 {
@@ -10,12 +11,12 @@ public class CCC22S3 {
         StringTokenizer nmk = new StringTokenizer(reader.readLine());
         int n = Integer.parseInt(nmk.nextToken());
         int m = Integer.parseInt(nmk.nextToken());
-        int k = Integer.parseInt(nmk.nextToken());
+        long k = Long.parseLong(nmk.nextToken());
 
         if (k < n) { System.out.println(-1); return; }
 
-        int sum = n;
-        int curr = 1;
+        long sum = n;
+        int curr = 0;
         int left = 0;
         int right = 0;
 
@@ -25,16 +26,30 @@ public class CCC22S3 {
             int next = curr + 1 > m ? 1 : curr + 1;
 
             if (sum + right - left > k) {
-                int difference = k - sum;
-                if (difference < right - left + 1) {
-                    l[right] = l[right - difference - 1];
-                } else { System.out.println(-1); return; }
+                long difference = k - sum;
+                l[right] = l[Math.toIntExact(right - difference - 1)];
+                sum = k;
             } else if (sum + right - left < k) {
                 l[right] = next;
-                sum += right - left;
+                sum += (right - left);
+            } else if (sum == k) {
+                if (right != 0) l[right] = l[right - 1];
+                else l[right] = next;
+            } else {
+                l[right] = next;
+                sum = k;
             }
-
+            curr = next;
             right++;
+
+            if (right - left >= m) left++;
+        }
+
+        if (sum != k) { System.out.println(-1); }
+        else {
+            StringBuilder s = new StringBuilder();
+            for (int j : l) s.append(j).append(" ");
+            System.out.println(s.toString().strip());
         }
     }
 }
