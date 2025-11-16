@@ -5,9 +5,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/MWC15_3P3BadNews.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/VM7WC16_5GoldJaydenStudiesTrees.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC06J4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC18J3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC18S1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC21S3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCOO1P1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC14Contest4P6SaveNagato.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/MockCCC18J3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/MockCCC18J4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/MockCCC18J5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/NQueens.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/SplittingASequence.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_28_2025_8_26_AM_[Changes]/TheCowSignal.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_28_2025_8_26_AM_[Changes]/TripletSum.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_28_2025_8_26_AM_[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_10_28_2025_8_26_AM__Changes_.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-10-28,_5_03 p_m__[Changes]/shelved.patch" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_2025-10-28__5_03p_m___Changes_.xml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/MWC15_3P3BadNews.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/MWC15_3P3BadNews.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/TSOCContest1_4AlexandAnimalRights.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/TSOCContest1_4AlexandAnimalRights.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,11 +72,14 @@
     "Application.BobsPortalTravel.executor": "Run",
     "Application.CCC03S3.executor": "Run",
     "Application.CCC05S4.executor": "Run",
+    "Application.CCC06J4.executor": "Run",
     "Application.CCC07S3.executor": "Run",
     "Application.CCC08S3.executor": "Run",
     "Application.CCC09S3.executor": "Run",
     "Application.CCC10J5.executor": "Run",
     "Application.CCC13S4.executor": "Run",
+    "Application.CCC18J3.executor": "Run",
+    "Application.CCC18S1.executor": "Run",
     "Application.CCC19S1.executor": "Run",
     "Application.CCC19S2.executor": "Run",
     "Application.CCC20S1.executor": "Run",
@@ -75,9 +95,11 @@
     "Application.CCC25S1.executor": "Run",
     "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
     "Application.CCC25S3PrettyPens.executor": "Run",
+    "Application.CCOO1P1.executor": "Run",
     "Application.CatchTheCat.executor": "Run",
     "Application.ChocolateFeast.executor": "Run",
     "Application.DMOPC14Contest1P5SurpriseTeleport.executor": "Run",
+    "Application.DMOPC14Contest4P6SaveNagato.executor": "Run",
     "Application.DMOPC17Contest2P3BadBunnies.executor": "Run",
     "Application.DWITE09R15RunningInCircles.executor": "Run",
     "Application.FindAllCycles.executor": "Run",
@@ -86,12 +108,18 @@
     "Application.ItItATree.executor": "Run",
     "Application.MWC15_3P3BadNews.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.MockCCC18J3.executor": "Run",
+    "Application.MockCCC18J4.executor": "Run",
+    "Application.MockCCCJ5.executor": "Run",
     "Application.Moo.executor": "Run",
+    "Application.NQueens.executor": "Run",
+    "Application.SplittingASequence.executor": "Run",
     "Application.SwapitySwapitySwap.executor": "Run",
     "Application.TSOCContest1_4AlexandAnimalRights.executor": "Run",
     "Application.TripPlanning.executor": "Run",
     "Application.TripletSum.executor": "Run",
     "Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor": "Run",
+    "Application.USACO2019JanuarySilverP1GrassPlanting.executor": "Run",
     "Application.USACO2024JanuaryBronzeP2Cannonball.executor": "Run",
     "Application.VM7WC163SilverCanShahirevengetthere.executor": "Run",
     "Application.VM7WC16_5GoldJaydenStudiesTrees.executor": "Run",
@@ -384,7 +412,15 @@
       <option name="project" value="LOCAL" />
       <updated>1761266032467</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="ben">
+      <option name="closed" value="true" />
+      <created>1761687573207</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1761687573207</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
