@@ -3,12 +3,6 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) throws IOException {
-        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
-        StringTokenizer t = new StringTokenizer(reader.readLine());
-        int n = Integer.parseInt(t.nextToken());
-        int m = Integer.parseInt(t.nextToken());
-        int q = Integer.parseInt(t.nextToken());
-
-
+        System.out.printf("%.02f", Double.MAX_VALUE);
     }
 }
