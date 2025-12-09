@@ -4,31 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC03S5.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC15S2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC16J4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC17S2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC15Contest6P4LineGraph.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Abeceda.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/AnimeConventions.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/CableTV.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Chemistry.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/GraphContest2P3Trees.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Hydration.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/ReverseSubstringPartitioning.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/ScanTron.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/TestAnxiety.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/FarmerJohnActuallyFarms.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/ReverseEngineering.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/USACO2020OpenSilverP1SocialDistancing.java" afterDir="false" />
+    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="we commit">
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Disjoint_Set_Test.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/CCC20S2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/CCC20S2.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/Pair.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/Pair.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Misc/Cezar.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC20S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC20S2.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/USACO/USACO2020OpenSilverP1SocialDistancing.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/USACO2020OpenSilverP1SocialDistancing.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -71,101 +50,103 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.ANoisyClass.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Abeceda.executor&quot;: &quot;Run&quot;,
-    &quot;Application.AnimeConventions.executor&quot;: &quot;Run&quot;,
-    &quot;Application.BigDeposits.executor&quot;: &quot;Run&quot;,
-    &quot;Application.BobsPortalTravel.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC03S3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC03S5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC05S4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC06J4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC07S3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC08S3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC09S3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC10J5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC13S4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC15S2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC16J4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC17S2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC18J3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC18S1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC19S1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC19S2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC20S1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC20S2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC21S1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC21S2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC21S3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC22S1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC22S2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC22S3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC23S1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC23S2.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC23S3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC25S1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC25S2CryptogramCrackingClub.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCC25S3PrettyPens.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CCOO1P1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CableTV.executor&quot;: &quot;Run&quot;,
-    &quot;Application.CatchTheCat.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Cezar.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Chemistry.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ChocolateFeast.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DMOPC14Contest1P5SurpriseTeleport.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DMOPC14Contest4P6SaveNagato.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DMOPC15Contest6P4LineGraph.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DMOPC17Contest2P3BadBunnies.executor&quot;: &quot;Run&quot;,
-    &quot;Application.DWITE09R15RunningInCircles.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FarmerJohnActuallyFarms.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FindAllCycles.executor&quot;: &quot;Run&quot;,
-    &quot;Application.FloodFillBasement.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GraphContest2P3Trees.executor&quot;: &quot;Run&quot;,
-    &quot;Application.GraphContest3P1TravellingSalesmen.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Hydration.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ItItATree.executor&quot;: &quot;Run&quot;,
-    &quot;Application.LargestMinimumDistance.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MWC15_3P3BadNews.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MaximumPermutationProduct.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MockCCC18J3.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MockCCC18J4.executor&quot;: &quot;Run&quot;,
-    &quot;Application.MockCCCJ5.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Moo.executor&quot;: &quot;Run&quot;,
-    &quot;Application.NQueens.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ReverseEngineering.executor&quot;: &quot;Run&quot;,
-    &quot;Application.ScanTron.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SplittingASequence.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SquirrelStructures.executor&quot;: &quot;Run&quot;,
-    &quot;Application.SwapitySwapitySwap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TSOCContest1_4AlexandAnimalRights.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TestAnxiety.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TripPlanning.executor&quot;: &quot;Run&quot;,
-    &quot;Application.TripletSum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor&quot;: &quot;Run&quot;,
-    &quot;Application.USACO2019JanuarySilverP1GrassPlanting.executor&quot;: &quot;Run&quot;,
-    &quot;Application.USACO2024JanuaryBronzeP2Cannonball.executor&quot;: &quot;Run&quot;,
-    &quot;Application.VM7WC163SilverCanShahirevengetthere.executor&quot;: &quot;Run&quot;,
-    &quot;Application.VM7WC16_5GoldJaydenStudiesTrees.executor&quot;: &quot;Run&quot;,
-    &quot;Application.maxCircularSum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.maxRectSum.executor&quot;: &quot;Run&quot;,
-    &quot;Application.maxSubstring.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/jians/Documents/Scripting/Java_Practice&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.sourceCode.JAVA&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.ANoisyClass.executor": "Run",
+    "Application.Abeceda.executor": "Run",
+    "Application.AnimeConventions.executor": "Run",
+    "Application.BigDeposits.executor": "Run",
+    "Application.BobsPortalTravel.executor": "Run",
+    "Application.CCC03S3.executor": "Run",
+    "Application.CCC03S5.executor": "Run",
+    "Application.CCC05S4.executor": "Run",
+    "Application.CCC06J4.executor": "Run",
+    "Application.CCC07S3.executor": "Run",
+    "Application.CCC08S3.executor": "Run",
+    "Application.CCC09S3.executor": "Run",
+    "Application.CCC10J5.executor": "Run",
+    "Application.CCC13S4.executor": "Run",
+    "Application.CCC15S2.executor": "Run",
+    "Application.CCC16J4.executor": "Run",
+    "Application.CCC17S2.executor": "Run",
+    "Application.CCC18J3.executor": "Run",
+    "Application.CCC18S1.executor": "Run",
+    "Application.CCC19S1.executor": "Run",
+    "Application.CCC19S2.executor": "Run",
+    "Application.CCC20S1.executor": "Run",
+    "Application.CCC20S2.executor": "Run",
+    "Application.CCC21S1.executor": "Run",
+    "Application.CCC21S2.executor": "Run",
+    "Application.CCC21S3.executor": "Run",
+    "Application.CCC22S1.executor": "Run",
+    "Application.CCC22S2.executor": "Run",
+    "Application.CCC22S3.executor": "Run",
+    "Application.CCC23S1.executor": "Run",
+    "Application.CCC23S2.executor": "Run",
+    "Application.CCC23S3.executor": "Run",
+    "Application.CCC25S1.executor": "Run",
+    "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
+    "Application.CCC25S3PrettyPens.executor": "Run",
+    "Application.CCOO1P1.executor": "Run",
+    "Application.CableTV.executor": "Run",
+    "Application.CatchTheCat.executor": "Run",
+    "Application.Cezar.executor": "Run",
+    "Application.Chemistry.executor": "Run",
+    "Application.ChocolateFeast.executor": "Run",
+    "Application.DMOPC14Contest1P5SurpriseTeleport.executor": "Run",
+    "Application.DMOPC14Contest4P6SaveNagato.executor": "Run",
+    "Application.DMOPC15Contest6P4LineGraph.executor": "Run",
+    "Application.DMOPC17Contest2P3BadBunnies.executor": "Run",
+    "Application.DWITE09R15RunningInCircles.executor": "Run",
+    "Application.Disjoint_Set_Test.executor": "Run",
+    "Application.FarmerJohnActuallyFarms.executor": "Run",
+    "Application.FindAllCycles.executor": "Run",
+    "Application.FloodFillBasement.executor": "Run",
+    "Application.GraphContest2P3Trees.executor": "Run",
+    "Application.GraphContest3P1TravellingSalesmen.executor": "Run",
+    "Application.Hydration.executor": "Run",
+    "Application.ItItATree.executor": "Run",
+    "Application.LargestMinimumDistance.executor": "Run",
+    "Application.MWC15_3P3BadNews.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.MaximumPermutationProduct.executor": "Run",
+    "Application.MockCCC18J3.executor": "Run",
+    "Application.MockCCC18J4.executor": "Run",
+    "Application.MockCCCJ5.executor": "Run",
+    "Application.Moo.executor": "Run",
+    "Application.NQueens.executor": "Run",
+    "Application.ReverseEngineering.executor": "Run",
+    "Application.ScanTron.executor": "Run",
+    "Application.SplittingASequence.executor": "Run",
+    "Application.SquirrelStructures.executor": "Run",
+    "Application.SwapitySwapitySwap.executor": "Run",
+    "Application.TSOCContest1_4AlexandAnimalRights.executor": "Run",
+    "Application.TestAnxiety.executor": "Run",
+    "Application.TripPlanning.executor": "Run",
+    "Application.TripletSum.executor": "Run",
+    "Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor": "Run",
+    "Application.USACO2019JanuarySilverP1GrassPlanting.executor": "Run",
+    "Application.USACO2020OpenSilverP1SocialDistancing.executor": "Run",
+    "Application.USACO2024JanuaryBronzeP2Cannonball.executor": "Run",
+    "Application.VM7WC163SilverCanShahirevengetthere.executor": "Run",
+    "Application.VM7WC16_5GoldJaydenStudiesTrees.executor": "Run",
+    "Application.maxCircularSum.executor": "Run",
+    "Application.maxRectSum.executor": "Run",
+    "Application.maxSubstring.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/jians/Documents/Scripting/Java_Practice",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "run.code.analysis.last.selected.profile": "pProject Default",
+    "settings.editor.selected.configurable": "preferences.sourceCode.JAVA"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/Olympiads/L3" />
@@ -470,7 +451,15 @@
       <option name="project" value="LOCAL" />
       <updated>1763860985105</updated>
     </task>
-    <option name="localTasksCounter" value="37" />
+    <task id="LOCAL-00037" summary="we commit">
+      <option name="closed" value="true" />
+      <created>1765241555722</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1765241555723</updated>
+    </task>
+    <option name="localTasksCounter" value="38" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -491,7 +480,8 @@
     <MESSAGE value="done tracking!" />
     <MESSAGE value="lets go" />
     <MESSAGE value="ben" />
-    <option name="LAST_COMMIT_MESSAGE" value="ben" />
+    <MESSAGE value="we commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="we commit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

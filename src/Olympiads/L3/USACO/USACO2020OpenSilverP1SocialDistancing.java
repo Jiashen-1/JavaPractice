@@ -2,6 +2,8 @@ package Olympiads.L3.USACO;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
+import java.util.Arrays;
+import java.util.Comparator;
 import java.util.StringTokenizer;
 
 public class USACO2020OpenSilverP1SocialDistancing {
@@ -18,24 +20,31 @@ public class USACO2020OpenSilverP1SocialDistancing {
             intervals[i][1] = b;
         }
 
+        Arrays.sort(intervals, Comparator.comparingLong(longs -> longs[0]));
+
         long left = 1;
         long right = 1000000000000000000L;
 
         while (left < right) {
             long mid = (left + right) / 2;
 
-            int count = 1;
-            int currInterval = 0;
-            long j = intervals[currInterval][0] + mid;
-
-            for (int i = 0; i < N; i++) {
-                if (intervals[currInterval][1] >= j && intervals[currInterval][0] <= j) {
-                    count++;
-                    j += mid;
-                } else {
-
+            long count = 0;
+            long prevIntLast = Long.MIN_VALUE;
+            for(long[] interval : intervals) {
+                long startAt = Math.max(prevIntLast, interval[0]);
+                if (interval[1] >= startAt) {
+                    count += (interval[1] - startAt) / mid + 1;
+                    prevIntLast = startAt + ((interval[1] - startAt) / mid + 1) * mid;
                 }
             }
+
+            if (count >= N) {
+                left = mid + 1;
+            } else {
+                right = mid;
+            }
         }
+
+        System.out.println(left - 1);
     }
 }
