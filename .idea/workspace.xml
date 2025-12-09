@@ -5,143 +5,30 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/ANoisyClass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/BigDeposits.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/MaximumPermutationProduct.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC03S5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC15S2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC16J4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC17S2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC15Contest6P4LineGraph.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Abeceda.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/AnimeConventions.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/CableTV.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Chemistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/GraphContest2P3Trees.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Hydration.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/ReverseSubstringPartitioning.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/ScanTron.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/TestAnxiety.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/FarmerJohnActuallyFarms.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/ReverseEngineering.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/USACO2020OpenSilverP1SocialDistancing.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/BacktoSchool24P1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/BobsPortalTravel.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC03S3$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC03S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC05S4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC06J4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC07S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC08S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC09S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC10J5.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC13S4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC18J3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC18J5.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC18S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC19S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC19S2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC20S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC20S2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC21S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC21S2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC21S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC22S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC22S2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC22S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC23S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC23S2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC23S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC24S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC24S2.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC24S3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S2CryptogramCrackingClub.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC25S3PrettyPens.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCO17P1VeraandTrailBuilding.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCOO1P1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CatchTheCat.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DMOPC13Contest1P4AFK.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DMOPC14Contest4P6SaveNagato.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DMOPC17Contest2P3BadBunnies.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/DWITE09R15RunningInCircles.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/FindAllCycles$1.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/FindAllCycles.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/FloodFillBasement.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/GraphContest3P1TravellingSalesmen.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/IsItATree.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/MWC15_3P3BadNews.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/MockCCC18J3.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/MockCCC18J4.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/MockCCC18J5.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Moo.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/NQueens.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Node.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Pair.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/SplittingASequence.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/SwapitySwapitySwap.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/TSOC15Contest1_5GiantAnts.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/TSOCContest1_4AlexandAnimalRights.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/TripPlanning.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Triplet.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/USACO2019FebruaryBronzeP2TheGreatRevegetation.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/USACO2019JanuarySilverP1GrassPlanting.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/USACO2024JanuaryBronzeP2Cannonball.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/VM7WC163SilverCanShahirevengetthere.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/VM7WC16_5GoldJaydenStudiesTrees.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/bfsData.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/node.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/point.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/visit.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/CCC20S2.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/CCC20S2.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/Pair.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/CCC/Pair.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/JavaPractice/Olympiads/L3/Misc/Cezar.class" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/BacktoSchool24P1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/BacktoSchool24P1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/BobsPortalTravel.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/BobsPortalTravel.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC03S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC03S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC05S4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC05S4.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC06J4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC06J4.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC07S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC07S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC08S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC08S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC09S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC09S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC10J5.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC10J5.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC13S4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC13S4.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC18J3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC18J3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC18J5.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC18J5.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC18S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC18S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC19S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC19S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC19S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC19S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC20S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC20S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC20S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC20S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC21S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC21S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC21S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC21S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC21S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC21S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC22S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC22S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC22S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC23S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC23S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC23S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC23S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC23S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC23S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC24S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC24S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC24S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC24S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC24S3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC24S3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC25S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC25S2CryptogramCrackingClub.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25S2CryptogramCrackingClub.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC25S3PrettyPens.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25S3PrettyPens.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCO17P1VeraandTrailBuilding.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCO/CCO17P1VeraandTrailBuilding.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCOO1P1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCO/CCOO1P1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CatchTheCat.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/CatchTheCat.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC13Contest1P4AFK.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC13Contest1P4AFK.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC14Contest1P5SurpriseTeleport.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC14Contest1P5SurpriseTeleport.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC14Contest4P6SaveNagato.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC14Contest4P6SaveNagato.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC17Contest2P3BadBunnies.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC17Contest2P3BadBunnies.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC21Contest6_P3AnArtProblem.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/DWITE09R15RunningInCircles.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/DWITE09R15RunningInCircles.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/FindAllCycles.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/FindAllCycles.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/FloodFillBasement.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/FloodFillBasement.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/GraphContest3P1TravellingSalesmen.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/GraphContest3P1TravellingSalesmen.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/IsItATree.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/IsItATree.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/MWC15_3P3BadNews.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/MWC15_3P3BadNews.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/MockCCC18J3.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/MockCCC18J3.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/MockCCC18J4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/MockCCC18J4.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/MockCCC18J5.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/MockCCC18J5.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/Moo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/Moo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/NQueens.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/NQueens.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/SplittingASequence.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/SplittingASequence.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/SwapitySwapitySwap.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/SwapitySwapitySwap.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/TSOC15Contest1_5GiantAnts.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/TSOC15Contest1_5GiantAnts.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/TSOCContest1_4AlexandAnimalRights.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/TSOCContest1_4AlexandAnimalRights.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/TripPlanning.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/TripPlanning.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/USACO2019FebruaryBronzeP2TheGreatRevegetation.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/USACO2019FebruaryBronzeP2TheGreatRevegetation.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/USACO2019JanuarySilverP1GrassPlanting.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/USACO2019JanuarySilverP1GrassPlanting.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/USACO2024JanuaryBronzeP2Cannonball.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/USACO2024JanuaryBronzeP2Cannonball.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/VM7WC163SilverCanShahirevengetthere.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/VM7WC163SilverCanShahirevengetthere.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/VM7WC16_5GoldJaydenStudiesTrees.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/VM7WC16_5GoldJaydenStudiesTrees.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC20S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC20S2.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -187,9 +74,12 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;Application.ANoisyClass.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Abeceda.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AnimeConventions.executor&quot;: &quot;Run&quot;,
     &quot;Application.BigDeposits.executor&quot;: &quot;Run&quot;,
     &quot;Application.BobsPortalTravel.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC03S3.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC03S5.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC05S4.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC06J4.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC07S3.executor&quot;: &quot;Run&quot;,
@@ -197,6 +87,9 @@
     &quot;Application.CCC09S3.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC10J5.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC13S4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC15S2.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC16J4.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CCC17S2.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC18J3.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC18S1.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC19S1.executor&quot;: &quot;Run&quot;,
@@ -216,16 +109,22 @@
     &quot;Application.CCC25S2CryptogramCrackingClub.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCC25S3PrettyPens.executor&quot;: &quot;Run&quot;,
     &quot;Application.CCOO1P1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CableTV.executor&quot;: &quot;Run&quot;,
     &quot;Application.CatchTheCat.executor&quot;: &quot;Run&quot;,
     &quot;Application.Cezar.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Chemistry.executor&quot;: &quot;Run&quot;,
     &quot;Application.ChocolateFeast.executor&quot;: &quot;Run&quot;,
     &quot;Application.DMOPC14Contest1P5SurpriseTeleport.executor&quot;: &quot;Run&quot;,
     &quot;Application.DMOPC14Contest4P6SaveNagato.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DMOPC15Contest6P4LineGraph.executor&quot;: &quot;Run&quot;,
     &quot;Application.DMOPC17Contest2P3BadBunnies.executor&quot;: &quot;Run&quot;,
     &quot;Application.DWITE09R15RunningInCircles.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FarmerJohnActuallyFarms.executor&quot;: &quot;Run&quot;,
     &quot;Application.FindAllCycles.executor&quot;: &quot;Run&quot;,
     &quot;Application.FloodFillBasement.executor&quot;: &quot;Run&quot;,
+    &quot;Application.GraphContest2P3Trees.executor&quot;: &quot;Run&quot;,
     &quot;Application.GraphContest3P1TravellingSalesmen.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Hydration.executor&quot;: &quot;Run&quot;,
     &quot;Application.ItItATree.executor&quot;: &quot;Run&quot;,
     &quot;Application.LargestMinimumDistance.executor&quot;: &quot;Run&quot;,
     &quot;Application.MWC15_3P3BadNews.executor&quot;: &quot;Run&quot;,
@@ -236,10 +135,13 @@
     &quot;Application.MockCCCJ5.executor&quot;: &quot;Run&quot;,
     &quot;Application.Moo.executor&quot;: &quot;Run&quot;,
     &quot;Application.NQueens.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseEngineering.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ScanTron.executor&quot;: &quot;Run&quot;,
     &quot;Application.SplittingASequence.executor&quot;: &quot;Run&quot;,
     &quot;Application.SquirrelStructures.executor&quot;: &quot;Run&quot;,
     &quot;Application.SwapitySwapitySwap.executor&quot;: &quot;Run&quot;,
     &quot;Application.TSOCContest1_4AlexandAnimalRights.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TestAnxiety.executor&quot;: &quot;Run&quot;,
     &quot;Application.TripPlanning.executor&quot;: &quot;Run&quot;,
     &quot;Application.TripletSum.executor&quot;: &quot;Run&quot;,
     &quot;Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor&quot;: &quot;Run&quot;,
@@ -552,7 +454,23 @@
       <option name="project" value="LOCAL" />
       <updated>1763253279007</updated>
     </task>
-    <option name="localTasksCounter" value="35" />
+    <task id="LOCAL-00035" summary="ben">
+      <option name="closed" value="true" />
+      <created>1763860979822</created>
+      <option name="number" value="00035" />
+      <option name="presentableId" value="LOCAL-00035" />
+      <option name="project" value="LOCAL" />
+      <updated>1763860979822</updated>
+    </task>
+    <task id="LOCAL-00036" summary="ben">
+      <option name="closed" value="true" />
+      <created>1763860985105</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1763860985105</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -574,5 +492,15 @@
     <MESSAGE value="lets go" />
     <MESSAGE value="ben" />
     <option name="LAST_COMMIT_MESSAGE" value="ben" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint type="java-exception">
+          <properties class="java.lang.ArrayIndexOutOfBoundsException" package="java.lang" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>
