@@ -50,7 +50,7 @@ public class Disjoint_Set_Test {
             q.add(new edge(a, b, i));
         }
 
-        DSU dsu = new DSU(N);
+        DSU_RoadNetwork dsu = new DSU_RoadNetwork(N);
         ArrayList<edge> edges = new ArrayList<>();
 
         while (!q.isEmpty() && edgeCount < N - 1) {

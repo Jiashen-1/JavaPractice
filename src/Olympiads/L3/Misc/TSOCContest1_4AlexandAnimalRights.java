@@ -4,8 +4,6 @@ import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.util.StringTokenizer;
 
-record Pair(int a, int b) {}
-
 public class TSOCContest1_4AlexandAnimalRights {
     static boolean[][] visited;
     static int rows;
