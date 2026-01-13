@@ -2,8 +2,13 @@ package Olympiads.L3.CCC;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
+import java.util.Arrays;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.PriorityQueue;
+
+record Pair25J5 (int a, int b) {}
+record Triple25J5 (int a, int b, int c) {}
 
 public class CCC25J5 {
     static int M;
@@ -16,19 +21,23 @@ public class CCC25J5 {
         C = Integer.parseInt(reader.readLine());
         M = Integer.parseInt(reader.readLine());
 
-        int[][] dis = new int[R + 1][C];
-        PriorityQueue<int[]> q = new PriorityQueue<>(Comparator.comparingInt(a -> a[2]));
-        for(int i = 0; i < C; i++) { int t = getTile(i, 0); q.add(new int[]{i, 0, t}); dis[0][i] = t; }
-        while (!q.isEmpty()) {
-            int[] next = q.poll();
+        int[] one = new int[C];
+        int[] two = new int[C];
 
-            if (next[2] <= dis[next[1]][next[0]]) {
-
+        for (int i = 0; i < R; i++) {
+            for (int j = 0; j < C; j++) {
+                int first = j > 0 ? one[j - 1] : Integer.MAX_VALUE;
+                int second = j < C - 1 ? one[j + 1] : Integer.MAX_VALUE;
+                int third = one[j];
+                two[j] = getTile(j, i) + Math.min(first, Math.min(second, third));
             }
+            one = two.clone();
         }
+        System.out.println(Arrays.stream(two).min().orElse(0));
     }
 
     static int getTile(int x, int y) {
-        return y == R ? 0 : (y*C%M+(x+1))%M;
+        int val = (y*C%M+(x+1))%M;
+        return y == R ? 0 : (val == 0 ? M : val);
     }
 }
