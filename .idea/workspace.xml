@@ -5,8 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25S4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC14ExamTimeP4ExamDelay.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/CCC09S4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/VM7WC163GoldHelloOfficer.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25J5.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25J5.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -58,6 +61,7 @@
     "Application.CCC07S3.executor": "Run",
     "Application.CCC08S3.executor": "Run",
     "Application.CCC09S3.executor": "Run",
+    "Application.CCC09S4.executor": "Run",
     "Application.CCC10J5.executor": "Run",
     "Application.CCC13S4.executor": "Run",
     "Application.CCC20S1.executor": "Run",
@@ -74,9 +78,11 @@
     "Application.CCC25S1.executor": "Run",
     "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
     "Application.CCC25S3PrettyPens.executor": "Run",
+    "Application.CCC25S4.executor": "Run",
     "Application.CatchTheCat.executor": "Run",
     "Application.ChocolateFeast.executor": "Run",
     "Application.DMOPC14Contest1P5SurpriseTeleport.executor": "Run",
+    "Application.DMOPC14ExamTimeP4ExamDelay.executor": "Run",
     "Application.DMOPC17Contest2P3BadBunnies.executor": "Run",
     "Application.DWITE09R15RunningInCircles.executor": "Run",
     "Application.FindAllCycles.executor": "Run",
@@ -91,6 +97,7 @@
     "Application.TripletSum.executor": "Run",
     "Application.USACO2019FebruaryBronzeP2TheGreatRevegetation.executor": "Run",
     "Application.USACO2024JanuaryBronzeP2Cannonball.executor": "Run",
+    "Application.VM7WC163GoldHelloOfficer.executor": "Run",
     "Application.VM7WC163SilverCanShahirevengetthere.executor": "Run",
     "Application.maxCircularSum.executor": "Run",
     "Application.maxRectSum.executor": "Run",
