@@ -1,0 +1,65 @@
+Index: src/Olympiads/L3/CCC22S3.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package Olympiads.L3;\r\n\r\nimport java.io.BufferedReader;\r\nimport java.io.InputStreamReader;\r\nimport java.util.Arrays;\r\nimport java.util.StringTokenizer;\r\n\r\npublic class CCC22S3 {\r\n    public static void main(String[] args) throws Exception {\r\n        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));\r\n        StringTokenizer nmk = new StringTokenizer(reader.readLine());\r\n        int n = Integer.parseInt(nmk.nextToken());\r\n        int m = Integer.parseInt(nmk.nextToken());\r\n        long k = Long.parseLong(nmk.nextToken());\r\n\r\n        if (k < n) { System.out.println(-1); return; }\r\n\r\n        long sum = n;\r\n        int curr = 0;\r\n        int left = 0;\r\n        int right = 0;\r\n\r\n        int[] l = new int[n];\r\n\r\n        while (right < n) {\r\n            int next = curr + 1 > m ? 1 : curr + 1;\r\n\r\n            if (sum + right - left > k) {\r\n                long difference = k - sum;\r\n                l[right] = l[Math.toIntExact(right - difference - 1)];\r\n                sum = k;\r\n            } else if (sum + right - left < k) {\r\n                l[right] = next;\r\n                sum += (right - left);\r\n            } else if (sum == k) {\r\n                if (right != 0) l[right] = l[right - 1];\r\n                else l[right] = next;\r\n            } else {\r\n                l[right] = next;\r\n                sum = k;\r\n            }\r\n            curr = next;\r\n            right++;\r\n\r\n            if (right - left >= m) left++;\r\n        }\r\n\r\n        if (sum != k) { System.out.println(-1); }\r\n        else {\r\n            StringBuilder s = new StringBuilder();\r\n            for (int j : l) s.append(j).append(\" \");\r\n            System.out.println(s.toString().strip());\r\n        }\r\n    }\r\n}\r\n
+===================================================================
+diff --git a/src/Olympiads/L3/CCC22S3.java b/src/Olympiads/L3/CCC22S3.java
+--- a/src/Olympiads/L3/CCC22S3.java	(revision 6683ee9d1e00046b08b615358067ce1ba203db5f)
++++ b/src/Olympiads/L3/CCC22S3.java	(date 1761921769951)
+@@ -42,7 +42,9 @@
+             curr = next;
+             right++;
+ 
+-            if (right - left >= m) left++;
++            if (right - left >= m){
++                left++;
++            }
+         }
+ 
+         if (sum != k) { System.out.println(-1); }
+Index: src/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>package Olympiads.L3;\r\n\r\nimport java.io.BufferedReader;\r\nimport java.io.InputStreamReader;\r\nimport java.util.StringTokenizer;\r\n\r\npublic class DMOPC21Contest6_P3AnArtProblem {\r\n    public static void main(String[] args) throws Exception {\r\n        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));\r\n        StringTokenizer t = new StringTokenizer(reader.readLine());\r\n        int n = Integer.parseInt(t.nextToken());\r\n        int m = Integer.parseInt(t.nextToken());\r\n        int k = Integer.parseInt(t.nextToken());\r\n\r\n\r\n    }\r\n}\r\n
+===================================================================
+diff --git a/src/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.java b/src/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.java
+--- a/src/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.java	(revision 6683ee9d1e00046b08b615358067ce1ba203db5f)
++++ b/src/Olympiads/L3/DMOPC21Contest6_P3AnArtProblem.java	(date 1761654410498)
+@@ -12,6 +12,37 @@
+         int m = Integer.parseInt(t.nextToken());
+         int k = Integer.parseInt(t.nextToken());
+ 
++        int[][] grid = new int[n][m];
++        int[][][] data = new int[n][m][4];
++
++        for (int i = 0; i < n; i++) {
++            StringTokenizer positions = new StringTokenizer(reader.readLine());
++            for (int j = 0; j < m; j++) {
++                grid[i][j] = Integer.parseInt(positions.nextToken());
++            }
++        }
+ 
++        int latestL = -1;
++        int latestR = -1;
++        int latestT = -1;
++        int latestB = -1;
++
++        for (int i = 0; i < n; i++) {
++            for (int j = 0, l = m - 1; j < m && l >= 0; j++, l--) {
++                if (grid[i][j] != 0) latestL = j;
++                if (grid[i][l] != 0) latestR = j;
++                data[i][j][0] = latestL;
++                data[i][j][1] = latestR;
++            }
++        }
++
++        for (int i = 0; i < m; i++) {
++            for (int j = 0, l = n - 1; j < n && l >= 0; j++, l--) {
++                if (grid[j][i] != 0) latestL = j;
++                if (grid[l][i] != 0) latestR = j;
++                data[j][i][2] = latestL;
++                data[j][i][3] = latestR;
++            }
++        }
+     }
+ }
