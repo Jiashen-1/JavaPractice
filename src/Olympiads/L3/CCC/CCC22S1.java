@@ -8,17 +8,13 @@ public class CCC22S1 {
         BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
         int num = Integer.parseInt(reader.readLine());
 
-        int n5 = num / 5;
+        int fives = num / 5 + 1;
         int count = 0;
 
-        for (int i = 0; i <= n5; i++) {
+        for (int i = 0; i < fives; i++) {
             int fours = (num - i * 5) / 4;
-            if (i * 5 + fours * 4 == num) {
-                count++;
-            }
+            if (i*5 + fours*4 == num) count++;
         }
-
         System.out.println(count);
-
     }
 }
