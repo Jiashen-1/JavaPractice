@@ -4,26 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC18S3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22J3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC23S4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/DMOPC16Contest4P5MigrantMascot.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/BobsVideoGame.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/ChainRule.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/JOI05FinalRoundP2String.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/MostlyTalking.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/VisitingGrandma.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/COWSplits.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/LineupQueries.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/Photoshoot.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/TWO_DConveyorBelt.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22S1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22S1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22S2.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC22S2.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25S4.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC25S4.java" afterDir="false" />
-    </list>
+    <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -68,19 +49,25 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.BesslaMotors.executor": "Run",
     "Application.BobsPortalTravel.executor": "Run",
     "Application.BobsVideoGame.executor": "Run",
     "Application.CCC03S3.executor": "Run",
     "Application.CCC05S4.executor": "Run",
+    "Application.CCC07J5.executor": "Run",
     "Application.CCC07S3.executor": "Run",
+    "Application.CCC07S4.executor": "Run",
     "Application.CCC08S3.executor": "Run",
     "Application.CCC09S3.executor": "Run",
     "Application.CCC09S4.executor": "Run",
     "Application.CCC10J5.executor": "Run",
     "Application.CCC13S4.executor": "Run",
+    "Application.CCC17S3.executor": "Run",
     "Application.CCC18S3.executor": "Run",
+    "Application.CCC19S3.executor": "Run",
     "Application.CCC20S1.executor": "Run",
     "Application.CCC20S2.executor": "Run",
+    "Application.CCC20S4.executor": "Run",
     "Application.CCC21S1.executor": "Run",
     "Application.CCC21S2.executor": "Run",
     "Application.CCC22J3.executor": "Run",
@@ -96,23 +83,29 @@
     "Application.CCC25S2CryptogramCrackingClub.executor": "Run",
     "Application.CCC25S3PrettyPens.executor": "Run",
     "Application.CCC25S4.executor": "Run",
+    "Application.CCCBadHaha.executor": "Run",
     "Application.COWSplits.executor": "Run",
     "Application.CatchTheCat.executor": "Run",
     "Application.ChainRule.executor": "Run",
     "Application.ChocolateFeast.executor": "Run",
+    "Application.CoinChange.executor": "Run",
     "Application.DMOPC14Contest1P5SurpriseTeleport.executor": "Run",
     "Application.DMOPC14ExamTimeP4ExamDelay.executor": "Run",
     "Application.DMOPC16Contest4P5MigrantMascot.executor": "Run",
+    "Application.DMOPC17Contest1P3HitchhikingFun.executor": "Run",
     "Application.DMOPC17Contest2P3BadBunnies.executor": "Run",
     "Application.DWITE09R15RunningInCircles.executor": "Run",
     "Application.FindAllCycles.executor": "Run",
     "Application.FloodFillBasement.executor": "Run",
+    "Application.Frog1.executor": "Run",
     "Application.GraphContest3P1TravellingSalesmen.executor": "Run",
     "Application.ItItATree.executor": "Run",
     "Application.JOI05FinalRoundP2String.executor": "Run",
+    "Application.Knapsack1.executor": "Run",
     "Application.LineupQueries.executor": "Run",
     "Application.Main.executor": "Run",
     "Application.Moo.executor": "Run",
+    "Application.MooRouteII.executor": "Run",
     "Application.MostlyTalking.executor": "Run",
     "Application.SlidingWindowSummation.executor": "Run",
     "Application.SwapitySwapitySwap.executor": "Run",
@@ -130,15 +123,17 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/jians/Documents/Scripting/Java_Practice",
+    "last_opened_file_path": "E:/Scripting/JavaPractice",
     "project.structure.last.edited": "Project",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
     "run.code.analysis.last.selected.profile": "pProject Default",
-    "settings.editor.selected.configurable": "preferences.keymap"
+    "settings.editor.selected.configurable": "editor.preferences.fonts.default",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -149,6 +144,14 @@
       <recent name="" />
     </key>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="" />
@@ -156,6 +159,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1746370634577</updated>
+      <workItem from="1771116027831" duration="204000" />
+      <workItem from="1771121697027" duration="1836000" />
     </task>
     <task id="LOCAL-00001" summary="bro">
       <option name="closed" value="true" />
@@ -413,8 +418,19 @@
       <option name="project" value="LOCAL" />
       <updated>1768517050204</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="ben">
+      <option name="closed" value="true" />
+      <created>1770082910253</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1770082910253</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -435,5 +451,9 @@
     <MESSAGE value="lets go" />
     <MESSAGE value="ben" />
     <option name="LAST_COMMIT_MESSAGE" value="ben" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
   </component>
 </project>

@@ -4,7 +4,7 @@ import java.io.BufferedReader;
 import java.io.InputStreamReader;
 import java.util.*;
 
-public class CCC25S3PrettyPens {
+public class CCC25S3 {
 
     public static int[] first_and_second(TreeMap<Integer, Integer> map) {
         int first = map.lastKey();
