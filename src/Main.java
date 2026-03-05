@@ -1,14 +1,16 @@
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
-import java.util.StringTokenizer;
+import java.util.*;
 
 public class Main {
     public static void main(String[] args) throws Exception {
 
     }
+
     static BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
     static StringTokenizer t;
 
     static void get() throws Exception { t = new StringTokenizer(reader.readLine()); }
     static int g() { return Integer.parseInt(t.nextToken()); }
+    static int p() throws Exception { return Integer.parseInt(reader.readLine()); }
 }

@@ -5,9 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Frog2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/GoodAim.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Vacation.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC00S4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26J3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26J4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26S2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26S3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/ARomanticDinner.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/CyclicSorting.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/GettingGoodAtProgramming.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Knapsack3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/DecliningInvitations.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/PurchasingMilk.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
     </list>
@@ -101,6 +110,7 @@
     &quot;Application.DMOPC17Contest1P3HitchhikingFun.executor&quot;: &quot;Run&quot;,
     &quot;Application.DMOPC17Contest2P3BadBunnies.executor&quot;: &quot;Run&quot;,
     &quot;Application.DWITE09R15RunningInCircles.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DecliningInvitations.executor&quot;: &quot;Run&quot;,
     &quot;Application.FindAllCycles.executor&quot;: &quot;Run&quot;,
     &quot;Application.FloodFillBasement.executor&quot;: &quot;Run&quot;,
     &quot;Application.Frog1.executor&quot;: &quot;Run&quot;,
@@ -128,11 +138,13 @@
     &quot;Application.maxRectSum.executor&quot;: &quot;Run&quot;,
     &quot;Application.maxSubstring.executor&quot;: &quot;Run&quot;,
     &quot;Application.temp.executor&quot;: &quot;Run&quot;,
+    &quot;Application.test.executor&quot;: &quot;Run&quot;,
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;extract.method.default.visibility&quot;: &quot;private&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
@@ -142,7 +154,7 @@
     &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
     &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
     &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.keymap&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
     &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
 }</component>
@@ -176,7 +188,25 @@
       <workItem from="1771295242697" duration="984000" />
       <workItem from="1771364736489" duration="7343000" />
       <workItem from="1771534792587" duration="7114000" />
-      <workItem from="1771624732684" duration="324000" />
+      <workItem from="1771624732684" duration="573000" />
+      <workItem from="1771786705509" duration="12668000" />
+      <workItem from="1771880424025" duration="8180000" />
+      <workItem from="1771900511562" duration="786000" />
+      <workItem from="1771970411609" duration="3656000" />
+      <workItem from="1772052539397" duration="168000" />
+      <workItem from="1772052722495" duration="6320000" />
+      <workItem from="1772062569085" duration="6690000" />
+      <workItem from="1772139058154" duration="4080000" />
+      <workItem from="1772153628369" duration="2008000" />
+      <workItem from="1772289475079" duration="778000" />
+      <workItem from="1772326071553" duration="3453000" />
+      <workItem from="1772379149041" duration="404000" />
+      <workItem from="1772413508582" duration="2784000" />
+      <workItem from="1772416587596" duration="1528000" />
+      <workItem from="1772484496687" duration="6695000" />
+      <workItem from="1772576044464" duration="1042000" />
+      <workItem from="1772657701400" duration="4821000" />
+      <workItem from="1772745493866" duration="624000" />
     </task>
     <task id="LOCAL-00001" summary="bro">
       <option name="closed" value="true" />
@@ -458,7 +488,15 @@
       <option name="project" value="LOCAL" />
       <updated>1771296139386</updated>
     </task>
-    <option name="localTasksCounter" value="36" />
+    <task id="LOCAL-00036" summary="ben">
+      <option name="closed" value="true" />
+      <created>1771625281568</created>
+      <option name="number" value="00036" />
+      <option name="presentableId" value="LOCAL-00036" />
+      <option name="project" value="LOCAL" />
+      <updated>1771625281568</updated>
+    </task>
+    <option name="localTasksCounter" value="37" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
