@@ -5,18 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24fc774e-1f84-45f6-88ce-69e5fbf58c2b" name="Changes" comment="ben">
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC00S4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26J3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26J4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26S2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC26S3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/DMOPC/ARomanticDinner.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/CyclicSorting.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/GettingGoodAtProgramming.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/Misc/Knapsack3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/DecliningInvitations.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/USACO/PurchasingMilk.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Olympiads/L3/CCC/CCC02S4.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
     </list>
@@ -116,6 +105,7 @@
     &quot;Application.Frog1.executor&quot;: &quot;Run&quot;,
     &quot;Application.GraphContest3P1TravellingSalesmen.executor&quot;: &quot;Run&quot;,
     &quot;Application.GymTour.executor&quot;: &quot;Run&quot;,
+    &quot;Application.IOI94P1.executor&quot;: &quot;Run&quot;,
     &quot;Application.ItItATree.executor&quot;: &quot;Run&quot;,
     &quot;Application.JOI05FinalRoundP2String.executor&quot;: &quot;Run&quot;,
     &quot;Application.Knapsack1.executor&quot;: &quot;Run&quot;,
@@ -206,7 +196,14 @@
       <workItem from="1772484496687" duration="6695000" />
       <workItem from="1772576044464" duration="1042000" />
       <workItem from="1772657701400" duration="4821000" />
-      <workItem from="1772745493866" duration="624000" />
+      <workItem from="1772745493866" duration="768000" />
+      <workItem from="1773095694639" duration="480000" />
+      <workItem from="1773178313813" duration="3882000" />
+      <workItem from="1773192510143" duration="19000" />
+      <workItem from="1773262275538" duration="4838000" />
+      <workItem from="1773276675024" duration="4949000" />
+      <workItem from="1773493930467" duration="97000" />
+      <workItem from="1773514355923" duration="1307000" />
     </task>
     <task id="LOCAL-00001" summary="bro">
       <option name="closed" value="true" />
@@ -496,7 +493,15 @@
       <option name="project" value="LOCAL" />
       <updated>1771625281568</updated>
     </task>
-    <option name="localTasksCounter" value="37" />
+    <task id="LOCAL-00037" summary="ben">
+      <option name="closed" value="true" />
+      <created>1772746237963</created>
+      <option name="number" value="00037" />
+      <option name="presentableId" value="LOCAL-00037" />
+      <option name="project" value="LOCAL" />
+      <updated>1772746237964</updated>
+    </task>
+    <option name="localTasksCounter" value="38" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
